@@ -1,0 +1,13 @@
+*.exe
+*.dll
+*.zip
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+*.tmp
+*.WebView2/
+Backups/
+.DS_Store
+Thumbs.db
