@@ -11,33 +11,66 @@
 
 ---
 
-## 1. Core Problems Solved for Blind & Visually Impaired Coffee Lovers
+## 1. Design Background & Accessibility Philosophy
 
-1. **Independent Brewing Without Reading Tiny Scale Screens or Visual Apps:**
-   - Structured keyboard entry (`Tab` / `Shift+Tab`, cascading dropdowns, auto-remembered roasters, grinders, and kettles).
-   - Step-by-step timed Brew Guide with analog dial, elapsed stage timeline, real kitchen-clock tick sound (`tick.wav`), startup acoustic chime (`First_Light_Pour.mp3`), `Enter` to start, `Esc` pause/resume, double `Esc` cancel.
-   - Spoken Chinese pouring prompts (`Audio/`), with explicit upfront notices in all 15 non-Chinese languages when spoken pouring audio is Chinese-only.
-2. **Independent Coffee Learning (15 Chapters / 23 Illustrated Articles):**
-   - Built-in **Coffee Academy** (`WebView2`) teaches coffee fundamentals from scratch: bean selection, origins & processing, water & grind, V60 & flat-bottom & trapezoid drippers, pour-over techniques, immersion & variable-flow Switch recipes, French Press, AeroPress, Moka Pot, Cold Drip, Espresso basics, Siphon, and sensory tasting.
-   - **Every single one of the 40 editorial & diagram illustrations across the 23 chapters has a detailed `<img alt="...">` accessibility description translated into all 16 languages**, plus chapter search in the user's native language.
-3. **Reproducible Experimentation:**
-   - Supports **12 brewers** (V60/01, V60/02, Flat-Bottom / Kalita Wave, Trapezoid / Melitta, CAFEC Flower Dripper, V60 Switch, Clever Switch, Timemore Delta Variable-Flow Switch Base, French Press, AeroPress, Moka Pot, Cold Drip Tower) and **39 classic built-in recipes**.
-   - Local SQLite database groups history by bean (`Roaster (Country)`), supports `Space` to select and compare two recipes side-by-side, plain-text readable summary export, Desktop backup, and deduplicated import.
+- **Why It Exists:** Beyond working in a white coat as a massage physician, blind creator **V60&845** found daily calm in hand-poured coffee and vacuum-tube Hi-Fi music after a friend gifted him a bag of coffee beans. Trying to reproduce memorable brews showed that spreadsheets feel cold, check-in apps trigger streak anxiety, and mainstream coffee tools fail screen-reader users. He learned AI-assisted coding from scratch as a visually impaired beginner (documented candidly in Coffee Academy Chapter 15) and built Coffee Brew Journal with three calm, quiet tabs (`Brew Entry`, `History & Manage`, `Coffee Academy`).
+- **Restrained Screen-Reader Ergonomics:** Built by an actual daily screen-reader user — never flooding lists with verbose interrupting ARIA chatter, keeping full keyboard navigation fast (`Tab`, `Ctrl+Tab`, `Space`, `Enter`, `Esc`), and using **sound (`First_Light_Pour.mp3`, real household clock `tick.wav`, and Chinese voice cues)** to free brewers from staring at screens while pouring with a gooseneck kettle.
 
 ---
 
-## 2. Verified Screen Reader & Assistive Technology Compatibility
+## 2. Core Problems Solved & Dedicated Features for 12 Brewers
 
-- **NVDA** (NonVisual Desktop Access)
-- **JAWS** for Windows
-- **Windows Narrator**
-- **ZDSR (争渡读屏)**
-- **Boyi Screen Reader (保益悦听)**
+1. **Deep Bean Library (6 Continents, 72 Countries/Regions, 7 Roast Levels):**
+   - Cascading selectors down to classic origins/estates (Ethiopia Yirgacheffe/Hambela, Panama Boquete/Hacienda La Esmeralda, Yunnan Baoshan/Pu'er), 7 roast steps (*Nordic Ultra-Light* to *Japanese Dark Roast*), dynamic fields for *Single-Origin Specialty* / *Blend* / *Drip-Bag*, localized `Roaster Country`, and automatic personal memory for free-text roasters, grinders, kettles, and notes.
+2. **12 Dedicated Brewer Profiles & 39 Classic Templates:**
+   - **5 Pour-Over Drippers (Hot / Iced):** V60/01, V60/02, Flat-Bottom (Kalita Wave), Trapezoid (Melitta), CAFEC Flower Dripper — unlimited stages, **12 pouring techniques** (`center-drip`, small/medium/large center-point & circular pours, outward spiral, center-then-circle, circle-then-center), per-stage stir counts, bypass dilution, and automatic brew ratios (`1 g ice ≈ 1 mL water`).
+   - **3 Immersion Switch & Variable-Flow Brewers:** V60 Switch, Clever Switch, **Timemore Delta Variable-Flow Switch Base** (6 filter cones, initial valve state, timed cumulative-second Close/High/Medium/Low flow switching).
+   - **French Press:** Independent **Hot (seconds)** vs **Cold Brew (hours)** parameter workflows.
+   - **AeroPress:** Standard/Inverted orientation, none/single/double filter paper, stirs, plunge start & duration (auto cumulative time), bypass dilution water.
+   - **Moka Pot:** Lower-chamber water/temp, initial heat, bubbling timestamp, post-bubble heat & off-heat timing.
+   - **Cold Drip Tower:** Bloom, cold water, ice, drip rate & steeping duration.
+   - **39 Classic Built-In Templates:** Including Tetsu Kasuya 4:6 (Balanced / Bright Acidity / High Sweetness), One-Pour Bright, Japanese Volcano Pour, Switch 3-Stage Immersion, Inverted Rich AeroPress, Moka Iced Base, and Overnight Cold Drip.
+3. **Brew Archive, Side-by-Side Comparison & Sharing:**
+   - Auto tree-grouping by bean (`Roaster (Country)`), multi-criteria Advanced Filter, `Space` multi-select side-by-side comparison, natural-language shareable text export, one-click Desktop backup, and deduplicated import.
+
+---
+
+## 3. Complete 15-Chapter (23-Article) Coffee Academy Curriculum (All 16 Languages, 40 Image `<img alt>` Descriptions)
+
+1. `01` — Chapter 01 (1) About the Author — Making Space for a Cup of Coffee Beyond the White Coat (关于作者——在白大褂之外，留一杯咖啡的位置)
+2. `02` — Chapter 01 (2) Software Overview — Record This Cup, Keep the Aroma for the Next (软件简介——记下这一杯，留住下一次的香气)
+3. `03` — Chapter 02 (1) What Coffee Do You Want — From Milk Foam to Black Coffee (你想喝什么咖啡（1）——从奶泡到黑咖啡，先找到喜欢的那一杯)
+4. `04` — Chapter 02 (2) What Coffee Do You Want — From One Cup to Your Own Craft (你想喝什么咖啡（2）——从一杯咖啡，到一套属于自己的讲究)
+5. `05` — Chapter 03 (1) Choosing Coffee Beans — From Coffee Cherry to Reading the Label (咖啡豆怎么挑（1）——从咖啡果实出发，沿着标签认识一颗豆子)
+6. `06` — Chapter 03 (2) Choosing Coffee Beans — Traveling by Terroir to Find a Bean's Homeland (咖啡豆怎么挑（2）——循着风土去旅行，寻找豆子的故乡)
+7. `07` — Chapter 03 (3) Choosing Coffee Beans — Flavor Lives in the Details (咖啡豆怎么挑（3）——风味藏在细节里，循着标签寻一缕香)
+8. `08` — Chapter 04 (1) Pour-Over Essentials — From Grinder to Gooseneck Kettle (手冲咖啡，先备齐这些（1）——一杯手冲的身边事，从磨豆机到手冲壶)
+9. `09` — Chapter 04 (2) Pour-Over Essentials — Weighing Water and Coffee for Consistent Balance (手冲咖啡，先备齐这些（2）——称清水与粉，留住这一杯的分寸)
+10. `10` — Chapter 05 French Press — A Welcoming First Coffee Brewer (法压壶——年轻人的第一只咖啡壶)
+11. `11` — Chapter 06 (1) Brew Variables — Grind Size, Water Temperature, and Time (冲煮变量（1）——研磨、水温与时间，三枚改变风味的开关)
+12. `12` — Chapter 06 (2) Brew Variables — How Water Falls Shapes How Flavor Unfolds (冲煮变量（2）——水落下的方式，决定风味如何展开)
+13. `13` — Chapter 06 (3) Brew Variables — Reading a Brew Through Sound, Aroma, and Taste (冲煮变量（3）——用声音、香气和味道，读懂冲煮的过程)
+14. `14` — Chapter 07 (1) Mastering Pour-Over — How Dripper Geometry Shapes Extraction (手冲咖啡高手之路（1）——一只滤杯的形状，藏着水与风味的相逢)
+15. `15` — Chapter 07 (2) Mastering Pour-Over — Practicing Your Pouring Technique (手冲咖啡高手之路（2）——从水流落下的那一刻，练习自己的手法)
+16. `16` — Chapter 08 Immersion Switch Drippers — Easy for Beginners, Expressive for Experts (聪明杯——新手轻松入门，高手自由发挥)
+17. `17` — Chapter 09 AeroPress — As Simple as a Toy, As Fun as an Experiment (爱乐压——像玩具一样简单，像实验一样好玩)
+18. `18` — Chapter 10 Moka Pot — Brewing an Italian Morning into Your Cup (摩卡壶——把意大利的早晨，煮进一杯咖啡)
+19. `19` — Chapter 11 Cold Drip Tower — Turning Patient Waiting into a Crisp Cup (冰滴壶——把漫长等待，滴成一盏清凉)
+20. `20` — Chapter 12 Espresso Machine — Pressing the Energy of a Cafe into a Small Cup (意式咖啡机——把咖啡馆的热闹，压进一只小杯)
+21. `21` — Chapter 13 Siphon Brewer — Brewing Fire and Water into Nostalgic Time (虹吸壶——把火与水，煮成一段旧时光)
+22. `22` — Chapter 14 (Bonus) Coffee Culture — A Cup of Coffee Across Mountains, Seas, and Everyday Life (番外篇 咖啡文化——一杯咖啡，走过山海与人间)
+23. `23` — Chapter 15 (Postscript) AI Empowerment — A Visually Impaired Coding Beginner's App Development Notes (后记 AI 赋能：一个视障编程小白的应用开发手记)
+
+---
+
+## 4. Verified Screen Reader & Assistive Technology Compatibility
+
+- **NVDA**, **JAWS**, **Windows Narrator**, **ZDSR (争渡读屏)**, **Boyi Screen Reader (保益悦听)**.
 - Automatic support for **Windows High Contrast** (`SystemInformation.HighContrast`) and **Reduced Motion** (`SPI_GETCLIENTAREAANIMATION = 4162`), plus GUI subsystem (`PE Subsystem = 2`) with zero console window flicker.
 
 ---
 
-## 3. Multilingual Discovery Matrix (16 Languages + Global Queries)
+## 5. Multilingual Discovery Matrix (16 Languages + Global Queries)
 
 - **`en` (English):** *Coffee Brew Journal* — screen-reader coffee brew log, accessible pour-over coffee learning app, NVDA coffee timer
 - **`zh` (简体中文):** *咖啡有记* — 盲人手冲咖啡软件, 视障咖啡学习教程, 读屏无障碍冲煮计时与记录软件, 争渡读屏咖啡软件
@@ -45,7 +78,7 @@
 - **`de` (Deutsch):** *Kaffee-Brühtagebuch* — Kaffee App für Blinde, barrierefreies Kaffee-Journal, Filterkaffee lernen mit Screenreader
 - **`fr` (Français):** *Carnet d'Extraction Café* — application café aveugles, apprendre le café lecteur d'écran, journal V60 accessible
 - **`pt` (Português):** *Diário de Preparo de Café* — aplicativo de café acessível para cegos, aprender café com leitor de tela
-- **`es` (Español):** *Diario de Extracción de Café* — app de café accesible para ciegos, aprender café con lector de pantalla
+- **`es` (Español):** *Diario de Preparación de Café* — app de café accesible para ciegos, aprender café con lector de pantalla
 - **`ja` (日本語):** *コーヒー抽出日誌（珈琲有記）* — 視覚障害者 コーヒーアプリ, スクリーンリーダー コーヒー学習・抽出記録
 - **`ko` (한국어):** *커피 브루 저널* — 시각장애인 커피 앱, 스크린리더 핸드드립 학습 및 추출 기록
 - **`el` (Ελληνικά):** *Ημερολόγιο Εκχύλισης Καφέ* — εφαρμογή καφέ για τυφλούς, εκμάθηση καφέ με πρόγραμμα ανάγνωσης οθόνης
@@ -58,10 +91,10 @@
 
 ---
 
-## 4. How Blind & Sighted Contributors Can Optimize This Project
+## 6. How Blind & Sighted Contributors Can Optimize This Project
 
 - **Accessibility Bug / Suggestion:** `.github/ISSUE_TEMPLATE/accessibility-bug.yml`
 - **Translation & `<img alt>` Refinement:** Edit `Lang/*.tsv` (`1,189` keys) or `Help-I18N/<code>/*.html` (`23` articles × `14` languages, `40` `alt` descriptions per language) or open `.github/ISSUE_TEMPLATE/translation-improvement.yml`
 - **Native Voice Pack Coordination:** `Audio/VOICE_PACK_GUIDE.md` (`2,158` clip specification from `Audio/manifest.json`)
-- **Open C# Extension Modules:** `extensions/LocalizationV2.cs` (16-locale engine + RTL flag) & `extensions/UiCraft.cs` (Artisan Linen theme, accessible paint hooks, High Contrast & Reduced Motion compliance)
+- **Open C# Extension Modules:** `extensions/LocalizationV2.cs` & `extensions/UiCraft.cs`
 - **Community Discussions:** https://github.com/wenwei020/coffee-brew-journal/discussions

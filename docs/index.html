@@ -207,14 +207,21 @@
       {
         "@type": "Course",
         "name": "Coffee Academy (Built into Coffee Brew Journal)",
-        "description": "A 15-chapter (23-article) offline specialty coffee course teaching beans, grind, water, pour-over drippers, immersion brewers, and sensory tasting across 16 languages with 40 screen-reader image descriptions.",
+        "description": "A 15-chapter (23-article) offline specialty coffee course teaching beans, grind, water, pour-over drippers, immersion brewers, sensory tasting through sound and aroma, and AI-assisted accessible development notes across 16 languages with 40 screen-reader image descriptions.",
         "provider": {
           "@type": "Person",
           "name": "V60&845"
         },
         "isAccessibleForFree": true,
         "inLanguage": ["zh", "en", "ru", "de", "fr", "pt", "es", "ja", "ko", "el", "hi", "vi", "th", "ar", "tr", "nl"],
-        "educationalUse": "Self-paced offline specialty coffee learning for blind, low-vision, and sighted brewers"
+        "educationalUse": "Self-paced offline specialty coffee learning for blind, low-vision, and sighted brewers",
+        "teaches": [
+          "Choosing specialty coffee beans and reading origin labels",
+          "Pour-over brewing with V60, Kalita Wave, Trapezoid, Flower Dripper, and 12 pour techniques",
+          "Immersion and variable-flow switch drippers including Timemore Delta",
+          "French Press (hot and cold brew), AeroPress (standard and inverted), Moka Pot, Cold Drip, Espresso, and Siphon",
+          "Reading coffee extraction through sound, aroma, and taste for blind and sighted brewers"
+        ]
       },
       {
         "@type": "FAQPage",
@@ -307,11 +314,11 @@
       <div class="grid">
         <article class="card">
           <h3>Verified Screen-Reader &amp; Keyboard UX</h3>
-          <p>Works smoothly with <strong>NVDA, JAWS, Windows Narrator, ZDSR (争渡读屏), and Boyi (保益悦听)</strong>. Full keyboard control (`Tab`, `Ctrl+Tab`, `Space`, `Enter`, `Esc`), GUI silent launch, Windows High Contrast, and Reduced Motion compliance.</p>
+          <p>Works smoothly with <strong>NVDA, JAWS, Windows Narrator, ZDSR (争渡读屏), and Boyi (保益悦听)</strong>. Full keyboard control (<code>Tab</code>, <code>Ctrl+Tab</code>, <code>Space</code>, <code>Enter</code>, <code>Esc</code>), GUI silent launch, Windows High Contrast, and Reduced Motion compliance.</p>
         </article>
         <article class="card">
           <h3>12 Brewers · 39 Recipes · 72 Origins</h3>
-          <p>Dial in V60/01 &amp; 02, Kalita Wave, Trapezoid, Flower Dripper, Hario Switch, Timemore Delta variable-flow switch, French Press, AeroPress, Moka Pot, and Cold Drip with automatic brew ratios and local SQLite side-by-side comparison.</p>
+          <p>Dedicated parameter pages for <strong>V60/01 &amp; 02, Kalita Wave, Trapezoid, Flower Dripper, Hario Switch, Timemore Delta variable-flow switch, French Press (hot seconds vs. cold-brew hours), AeroPress (standard/inverted &amp; bypass), Moka Pot, and Cold Drip Tower</strong>—plus 39 templates and 7 roast levels.</p>
         </article>
         <article class="card">
           <h3>15-Chapter Illustrated Coffee Academy</h3>
@@ -327,6 +334,53 @@
         <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Coffee Brew Journal v1.2.0 Entry screen showing Coffee Bean Info fields including Roaster, Roaster Country, Bean Type, Origin, Process, and Roast Level in warm linen colors." width="960" height="720">
         <figcaption>Coffee Brew Journal v1.2.0 — Structured keyboard entry screen with 72 coffee-producing regions and Artisan Linen theme.</figcaption>
       </figure>
+    </section>
+
+    <section aria-labelledby="sec-story">
+      <h2 id="sec-story">Design Story &amp; Accessibility Philosophy</h2>
+      <div class="card">
+        <p><strong>Created by V60&amp;845</strong> — a blind Chinese massage physician who spends his hours beyond the white coat brewing pour-over coffee and listening to vacuum-tube Hi-Fi audio. Inspired by a single gifted bag of coffee beans, he built Coffee Brew Journal with AI assistance when no existing tool combined deep specialty coffee parameter tracking with true, calm screen-reader ergonomics.</p>
+        <ul>
+          <li><strong>Quiet Tabletop Journal Aesthetic:</strong> Three focused tabs (Brew Entry, History &amp; Manage, Coffee Academy) with zero ads, zero mandatory accounts, and zero social-streak anxiety.</li>
+          <li><strong>Restrained Screen-Reader Ergonomics:</strong> Clean focus order without verbose ARIA chatter, full keyboard workflow, and acoustic cues that free brewers from staring at a screen while pouring hot water.</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="Watercolor illustration of blind Chinese massage physician V60&amp;845 in a white coat and dark sunglasses pouring water from a gooseneck kettle into a V60 dripper, with a vacuum-tube Hi-Fi audio system on a shelf in the background." width="512" height="768">
+        <figcaption>Watercolor portrait of creator V60&amp;845: coffee pouring and Hi-Fi listening beyond the white coat.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="sec-academy">
+      <h2 id="sec-academy">Complete 15-Chapter (23-Article) Coffee Academy Curriculum</h2>
+      <div class="card">
+        <p>Available offline inside Coffee Brew Journal in all <strong>16 languages</strong> with full-text search and <strong>40 screen-reader image descriptions</strong>:</p>
+        <ol>
+          <li>Chapter 01 (1) About the Author — Making Space for a Cup of Coffee Beyond the White Coat</li>
+          <li>Chapter 01 (2) Software Overview — Record This Cup, Keep the Aroma for the Next</li>
+          <li>Chapter 02 (1) What Coffee Do You Want — From Milk Foam to Black Coffee</li>
+          <li>Chapter 02 (2) What Coffee Do You Want — From One Cup to Your Own Craft</li>
+          <li>Chapter 03 (1) Choosing Coffee Beans — From Coffee Cherry to Reading the Label</li>
+          <li>Chapter 03 (2) Choosing Coffee Beans — Traveling by Terroir to Find a Bean's Homeland</li>
+          <li>Chapter 03 (3) Choosing Coffee Beans — Flavor Lives in the Details</li>
+          <li>Chapter 04 (1) Pour-Over Essentials — From Grinder to Gooseneck Kettle</li>
+          <li>Chapter 04 (2) Pour-Over Essentials — Weighing Water and Coffee for Consistent Balance</li>
+          <li>Chapter 05 French Press — A Welcoming First Coffee Brewer</li>
+          <li>Chapter 06 (1) Brew Variables — Grind Size, Water Temperature, and Time</li>
+          <li>Chapter 06 (2) Brew Variables — How Water Falls Shapes How Flavor Unfolds</li>
+          <li><strong>Chapter 06 (3) Brew Variables — Reading a Brew Through Sound, Aroma, and Taste</strong></li>
+          <li>Chapter 07 (1) Mastering Pour-Over — How Dripper Geometry Shapes Extraction</li>
+          <li>Chapter 07 (2) Mastering Pour-Over — Practicing Your Pouring Technique</li>
+          <li>Chapter 08 Immersion Switch Drippers — Easy for Beginners, Expressive for Experts</li>
+          <li>Chapter 09 AeroPress — As Simple as a Toy, As Fun as an Experiment</li>
+          <li>Chapter 10 Moka Pot — Brewing an Italian Morning into Your Cup</li>
+          <li>Chapter 11 Cold Drip Tower — Turning Patient Waiting into a Crisp Cup</li>
+          <li>Chapter 12 Espresso Machine — Pressing the Energy of a Cafe into a Small Cup</li>
+          <li>Chapter 13 Siphon Brewer — Brewing Fire and Water into Nostalgic Time</li>
+          <li>Chapter 14 (Bonus) Coffee Culture — A Cup of Coffee Across Mountains, Seas, and Everyday Life</li>
+          <li><strong>Chapter 15 (Postscript) AI Empowerment — A Visually Impaired Coding Beginner's App Development Notes</strong></li>
+        </ol>
+      </div>
     </section>
 
     <section aria-labelledby="sec-contribute">
