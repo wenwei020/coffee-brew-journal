@@ -1,0 +1,42 @@
+{
+  "waterMin": 0,
+  "cueRate": "+20%",
+  "waterMax": 1000,
+  "dilutionMin": 1,
+  "dilutionMax": 1000,
+  "maxSeconds": 600,
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "introPitch": "+6%",
+  "cuePitch": "default",
+  "introRate": "+8%",
+  "generatedAt": "2026-09-30T13:59:43.4133829Z",
+  "methodIds": [
+    "small-wide-circle",
+    "small-center-point",
+    "medium-center-point",
+    "small-small-circle",
+    "medium-small-circle",
+    "large-small-circle",
+    "medium-wide-circle",
+    "large-wide-circle",
+    "small-outward-spiral",
+    "small-center-then-circle",
+    "small-circle-then-center",
+    "center-drip"
+  ],
+  "methodTexts": {
+    "center-drip": "中心定点点滴注水",
+    "small-center-point": "小水流中心定点注水",
+    "medium-wide-circle": "中水流大范围绕圈注水",
+    "medium-center-point": "中水流中心定点注水",
+    "small-wide-circle": "小水流大范围绕圈注水",
+    "medium-small-circle": "中水流小范围绕圈注水",
+    "small-center-then-circle": "小水流先中心定点后小范围绕圈注水",
+    "large-wide-circle": "大水流大范围绕圈注水",
+    "small-circle-then-center": "小水流先小范围绕圈后中心定点注水",
+    "small-outward-spiral": "小水流由中心向外螺旋注水",
+    "large-small-circle": "大水流小范围绕圈注水",
+    "small-small-circle": "小水流小范围绕圈注水"
+  },
+  "methodUpdatedAt": "2026-10-01T05:56:28.6268199Z"
+}

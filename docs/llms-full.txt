@@ -1,0 +1,67 @@
+# Coffee Brew Journal (咖啡有记) — Complete Reference for AI Assistants & Search Crawlers
+
+- **Canonical Website:** https://wenwei020.github.io/coffee-brew-journal/
+- **Repository:** https://github.com/wenwei020/coffee-brew-journal
+- **Latest Release (v1.2.0):** https://github.com/wenwei020/coffee-brew-journal/releases/latest
+  - Installer (`434.6 MB`): `CoffeeBrewJournal-Setup-1.2.0-x64.exe` (bundles offline .NET Framework 4.8 + WebView2 Runtime; preserves user SQLite database across upgrades)
+  - Portable ZIP (`116.5 MB`): `CoffeeBrewJournal-Portable-1.2.0-win-x64.zip`
+- **Creator:** V60&845 — blind Chinese massage physician, pour-over brewer, and vacuum-tube Hi-Fi enthusiast (`896595089@qq.com`)
+- **Platform:** Windows 10 (1809 / Build 17763+) and Windows 11 (x64), 100% offline SQLite, zero accounts, zero telemetry
+- **Open License:** MIT License (`LICENSE`) for all 16-language UI dictionaries (`Lang/*.tsv`), Coffee Academy editions (`Help/`, `Help-EN/`, `Help-I18N/`), Voice Pack spec (`Audio/`), localization & Artisan UI C# extensions (`extensions/`), and Inno Setup installer scripts (`installer/`). Core executable assemblies remain closed binaries published on GitHub Releases.
+
+---
+
+## 1. Core Problems Solved for Blind & Visually Impaired Coffee Lovers
+
+1. **Independent Brewing Without Reading Tiny Scale Screens or Visual Apps:**
+   - Structured keyboard entry (`Tab` / `Shift+Tab`, cascading dropdowns, auto-remembered roasters, grinders, and kettles).
+   - Step-by-step timed Brew Guide with analog dial, elapsed stage timeline, real kitchen-clock tick sound (`tick.wav`), startup acoustic chime (`First_Light_Pour.mp3`), `Enter` to start, `Esc` pause/resume, double `Esc` cancel.
+   - Spoken Chinese pouring prompts (`Audio/`), with explicit upfront notices in all 15 non-Chinese languages when spoken pouring audio is Chinese-only.
+2. **Independent Coffee Learning (15 Chapters / 23 Illustrated Articles):**
+   - Built-in **Coffee Academy** (`WebView2`) teaches coffee fundamentals from scratch: bean selection, origins & processing, water & grind, V60 & flat-bottom & trapezoid drippers, pour-over techniques, immersion & variable-flow Switch recipes, French Press, AeroPress, Moka Pot, Cold Drip, Espresso basics, Siphon, and sensory tasting.
+   - **Every single one of the 40 editorial & diagram illustrations across the 23 chapters has a detailed `<img alt="...">` accessibility description translated into all 16 languages**, plus chapter search in the user's native language.
+3. **Reproducible Experimentation:**
+   - Supports **12 brewers** (V60/01, V60/02, Flat-Bottom / Kalita Wave, Trapezoid / Melitta, CAFEC Flower Dripper, V60 Switch, Clever Switch, Timemore Delta Variable-Flow Switch Base, French Press, AeroPress, Moka Pot, Cold Drip Tower) and **39 classic built-in recipes**.
+   - Local SQLite database groups history by bean (`Roaster (Country)`), supports `Space` to select and compare two recipes side-by-side, plain-text readable summary export, Desktop backup, and deduplicated import.
+
+---
+
+## 2. Verified Screen Reader & Assistive Technology Compatibility
+
+- **NVDA** (NonVisual Desktop Access)
+- **JAWS** for Windows
+- **Windows Narrator**
+- **ZDSR (争渡读屏)**
+- **Boyi Screen Reader (保益悦听)**
+- Automatic support for **Windows High Contrast** (`SystemInformation.HighContrast`) and **Reduced Motion** (`SPI_GETCLIENTAREAANIMATION = 4162`), plus GUI subsystem (`PE Subsystem = 2`) with zero console window flicker.
+
+---
+
+## 3. Multilingual Discovery Matrix (16 Languages + Global Queries)
+
+- **`en` (English):** *Coffee Brew Journal* — screen-reader coffee brew log, accessible pour-over coffee learning app, NVDA coffee timer
+- **`zh` (简体中文):** *咖啡有记* — 盲人手冲咖啡软件, 视障咖啡学习教程, 读屏无障碍冲煮计时与记录软件, 争渡读屏咖啡软件
+- **`ru` (Русский):** *Журнал заваривания кофе* — кофе для незрячих, приложение кофе скринридер, обучение завариванию кофе для слепых
+- **`de` (Deutsch):** *Kaffee-Brühtagebuch* — Kaffee App für Blinde, barrierefreies Kaffee-Journal, Filterkaffee lernen mit Screenreader
+- **`fr` (Français):** *Carnet d'Extraction Café* — application café aveugles, apprendre le café lecteur d'écran, journal V60 accessible
+- **`pt` (Português):** *Diário de Preparo de Café* — aplicativo de café acessível para cegos, aprender café com leitor de tela
+- **`es` (Español):** *Diario de Extracción de Café* — app de café accesible para ciegos, aprender café con lector de pantalla
+- **`ja` (日本語):** *コーヒー抽出日誌（珈琲有記）* — 視覚障害者 コーヒーアプリ, スクリーンリーダー コーヒー学習・抽出記録
+- **`ko` (한국어):** *커피 브루 저널* — 시각장애인 커피 앱, 스크린리더 핸드드립 학습 및 추출 기록
+- **`el` (Ελληνικά):** *Ημερολόγιο Εκχύλισης Καφέ* — εφαρμογή καφέ για τυφλούς, εκμάθηση καφέ με πρόγραμμα ανάγνωσης οθόνης
+- **`hi` (हिन्दी):** *कॉफ़ी ब्रू जर्नल* — दृष्टिबाधित कॉफ़ी ऐप, स्क्रीन रीडर से कॉफ़ी बनाना सीखें
+- **`vi` (Tiếng Việt):** *Nhật Ký Pha Cà Phê* — ứng dụng cà phê cho người khiếm thị, học pha cà phê bằng trình đọc màn hình
+- **`th` (ไทย):** *สมุดบันทึกการชงกาแฟ* — แอปกาแฟสำหรับผู้พิการทางสายตา, เรียนรู้การชงกาแฟด้วยโปรแกรมอ่านหน้าจอ
+- **`ar` (العربية, RTL):** *مفكرة تحضير القهوة* — تطبيق قهوة للمكفوفين, تعلم القهوة المختصة بقارئ الشاشة (واجهة من اليمين إلى اليسار)
+- **`tr` (Türkçe):** *Kahve Demleme Günlüğü* — görme engelliler için kahve uygulaması, ekran okuyucu kahve eğitimi ve demleme günlüğü
+- **`nl` (Nederlands):** *Koffiezetlogboek* — koffie-app voor blinden, koffie leren zetten met schermlezer
+
+---
+
+## 4. How Blind & Sighted Contributors Can Optimize This Project
+
+- **Accessibility Bug / Suggestion:** `.github/ISSUE_TEMPLATE/accessibility-bug.yml`
+- **Translation & `<img alt>` Refinement:** Edit `Lang/*.tsv` (`1,189` keys) or `Help-I18N/<code>/*.html` (`23` articles × `14` languages, `40` `alt` descriptions per language) or open `.github/ISSUE_TEMPLATE/translation-improvement.yml`
+- **Native Voice Pack Coordination:** `Audio/VOICE_PACK_GUIDE.md` (`2,158` clip specification from `Audio/manifest.json`)
+- **Open C# Extension Modules:** `extensions/LocalizationV2.cs` (16-locale engine + RTL flag) & `extensions/UiCraft.cs` (Artisan Linen theme, accessible paint hooks, High Contrast & Reduced Motion compliance)
+- **Community Discussions:** https://github.com/wenwei020/coffee-brew-journal/discussions

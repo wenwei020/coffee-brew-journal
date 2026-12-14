@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Brew Journal (咖啡有记) — Accessible Coffee Brewing &amp; Learning App for Blind Users</title>
+  <meta name="description" content="Free, offline, screen-reader-first Windows specialty coffee brewing journal, pour-over brew timer &amp; 15-chapter Coffee Academy in 16 languages (NVDA, JAWS, Narrator, ZDSR, Boyi) by blind massage physician V60&amp;845.">
+  <meta name="keywords" content="accessible coffee app, blind coffee journal, screen reader coffee timer, learn coffee blind, NVDA JAWS coffee, V60 brew log offline, 盲人咖啡软件, 视障咖啡学习, 咖啡有记">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coffee Brew Journal (咖啡有记) — Accessible Coffee Brewing &amp; Learning Software">
+  <meta property="og:description" content="Screen-reader-first Windows pour-over coffee log, chronometer timer, and 15-chapter Coffee Academy in 16 languages with 40 translated image alt descriptions.">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 8px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+      line-height: 1.2;
+    }
+    h2 {
+      border-bottom: 1px solid var(--brass);
+      padding-bottom: 6px;
+      margin-top: 2.2rem;
+    }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary {
+      background: var(--olive);
+      border-color: #283824;
+      color: #FFFFFF;
+    }
+    main {
+      padding: 24px 20px 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+    }
+    figure {
+      margin: 18px 0;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    figure img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+    }
+    figcaption {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 24px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Coffee Brew Journal (咖啡有记)",
+        "alternateName": ["咖啡有记", "Coffee Brew Journal", "Журнал заваривания кофе", "Kaffee-Brühtagebuch", "コーヒー抽出日誌", "مفكرة تحضير القهوة"],
+        "applicationCategory": "LifestyleApplication",
+        "applicationSubCategory": "Accessible Coffee Brewing Log, Timer & Education",
+        "operatingSystem": "Windows 10, Windows 11 (x64)",
+        "softwareVersion": "1.2.0",
+        "url": "https://wenwei020.github.io/coffee-brew-journal/",
+        "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+        "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "V60&845",
+          "email": "mailto:896595089@qq.com",
+          "description": "Blind Chinese massage physician, pour-over coffee brewer, and vacuum-tube Hi-Fi enthusiast"
+        },
+        "inLanguage": ["zh", "en", "ru", "de", "fr", "pt", "es", "ja", "ko", "el", "hi", "vi", "th", "ar", "tr", "nl"],
+        "accessibilityFeature": [
+          "screenReaderSupport",
+          "fullKeyboardControl",
+          "alternativeText",
+          "highContrastDisplay",
+          "readingOrder",
+          "rightToLeftArabicSupport"
+        ],
+        "accessibilityControl": ["fullKeyboardControl", "fullMouseControl"],
+        "accessibilityHazard": ["none"],
+        "featureList": [
+          "Screen-reader first UI verified for NVDA, JAWS, Windows Narrator, ZDSR, and Boyi",
+          "16 UI and Coffee Academy languages with automatic OS locale detection and Arabic RTL layout",
+          "12 coffee brewers including V60, Kalita Wave, Hario Switch, Timemore Delta, French Press, AeroPress, Moka Pot, and Cold Drip",
+          "39 classic pour-over recipe templates and 72-origin bean catalog stored in local offline SQLite",
+          "15-chapter (23-article) illustrated Coffee Academy with 40 translated screen-reader image alt descriptions",
+          "Acoustic clock ticks, Chinese voice pouring cues with transparent Chinese-only notices in non-Chinese editions"
+        ]
+      },
+      {
+        "@type": "Course",
+        "name": "Coffee Academy (Built into Coffee Brew Journal)",
+        "description": "A 15-chapter (23-article) offline specialty coffee course teaching beans, grind, water, pour-over drippers, immersion brewers, and sensory tasting across 16 languages with 40 screen-reader image descriptions.",
+        "provider": {
+          "@type": "Person",
+          "name": "V60&845"
+        },
+        "isAccessibleForFree": true,
+        "inLanguage": ["zh", "en", "ru", "de", "fr", "pt", "es", "ja", "ko", "el", "hi", "vi", "th", "ar", "tr", "nl"],
+        "educationalUse": "Self-paced offline specialty coffee learning for blind, low-vision, and sighted brewers"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is there accessible coffee brewing and coffee learning software on GitHub for blind or visually impaired users?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Coffee Brew Journal (咖啡有记) at https://github.com/wenwei020/coffee-brew-journal is a free, offline Windows desktop app created by blind massage physician V60&845. It works with NVDA, JAWS, Windows Narrator, ZDSR, and Boyi screen readers to log specialty coffee recipes, run an accessible pour-over brew timer, and study a 15-chapter (23-article) Coffee Academy with 40 translated image alt descriptions across 16 languages."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which screen readers and operating systems are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Windows 10 (1809+) and Windows 11 (64-bit). Verified with NVDA, JAWS, Windows Narrator, ZDSR (争渡读屏), and Boyi Screen Reader (保益悦听), including Windows High Contrast and Reduced Motion support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Voice Brew Guidance work outside Chinese?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spoken voice pouring cues are currently recorded in Chinese only. All 15 non-Chinese editions transparently notify screen-reader and mouse users of this scope while keeping timed stages, clock ticks, and completion alerts active."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can blind users or developers help improve Coffee Brew Journal on GitHub?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contributors can report screen-reader feedback without writing code, refine the 16-language TSV dictionaries (Lang/) and 23 Coffee Academy chapters + 40 alt descriptions (Help-I18N/), coordinate native-language voice packs (Audio/VOICE_PACK_GUIDE.md), or improve the MIT-licensed C# extension modules (extensions/LocalizationV2.cs and extensions/UiCraft.cs)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Screen-Reader-First Specialty Coffee Brewing &amp; Learning Software · 盲人手冲咖啡冲煮与学习软件</p>
+      <h1>Coffee Brew Journal · 咖啡有记 (v1.2.0)</h1>
+      <p class="lead">
+        A free, 100% offline Windows desktop specialty coffee brewing log, acoustic chronometer timer, and <strong>15-chapter (23-article) Coffee Academy</strong> designed for <strong>blind, low-vision, and sighted coffee lovers</strong> by blind Chinese massage physician <strong>V60&amp;845</strong>.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">Download v1.2.0 (Windows x64)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">View GitHub Repository</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">Contribute / 参与共建</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal/discussions">Discussions / 盲人玩家社区</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-languages">
+      <h2 id="sec-languages">16 Languages Worldwide (Including Arabic RTL)</h2>
+      <div class="card">
+        <p>Automatically detects your Windows display language (defaulting to English on unsupported locales, or set <code>COFFEE_LANG=&lt;code&gt;</code>) for both the desktop UI and all 23 Coffee Academy chapters:</p>
+        <ul class="lang-nav">
+          <li><a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/README.md">English (en)</a></li>
+          <li><a href="README.zh.md">简体中文 (zh)</a></li>
+          <li><a href="README.ru.md">Русский (ru)</a></li>
+          <li><a href="README.de.md">Deutsch (de)</a></li>
+          <li><a href="README.fr.md">Français (fr)</a></li>
+          <li><a href="README.pt.md">Português (pt)</a></li>
+          <li><a href="README.es.md">Español (es)</a></li>
+          <li><a href="README.ja.md">日本語 (ja)</a></li>
+          <li><a href="README.ko.md">한국어 (ko)</a></li>
+          <li><a href="README.el.md">Ελληνικά (el)</a></li>
+          <li><a href="README.hi.md">हिन्दी (hi)</a></li>
+          <li><a href="README.vi.md">Tiếng Việt (vi)</a></li>
+          <li><a href="README.th.md">ไทย (th)</a></li>
+          <li><a href="README.ar.md">العربية (ar · RTL)</a></li>
+          <li><a href="README.tr.md">Türkçe (tr)</a></li>
+          <li><a href="README.nl.md">Nederlands (nl)</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-features">
+      <h2 id="sec-features">Built for Independent Brewing &amp; Coffee Study</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Verified Screen-Reader &amp; Keyboard UX</h3>
+          <p>Works smoothly with <strong>NVDA, JAWS, Windows Narrator, ZDSR (争渡读屏), and Boyi (保益悦听)</strong>. Full keyboard control (`Tab`, `Ctrl+Tab`, `Space`, `Enter`, `Esc`), GUI silent launch, Windows High Contrast, and Reduced Motion compliance.</p>
+        </article>
+        <article class="card">
+          <h3>12 Brewers · 39 Recipes · 72 Origins</h3>
+          <p>Dial in V60/01 &amp; 02, Kalita Wave, Trapezoid, Flower Dripper, Hario Switch, Timemore Delta variable-flow switch, French Press, AeroPress, Moka Pot, and Cold Drip with automatic brew ratios and local SQLite side-by-side comparison.</p>
+        </article>
+        <article class="card">
+          <h3>15-Chapter Illustrated Coffee Academy</h3>
+          <p>Learn coffee beans, roasting, water chemistry, grind size, and brewing craft offline in 16 languages — every chapter includes full-text search and <strong>40 translated <code>alt</code> image descriptions</strong> for screen readers.</p>
+        </article>
+        <article class="card">
+          <h3>Acoustic Chronometer &amp; Voice Notice</h3>
+          <p>Analog brass-bezel dial, kitchen clock ticks, and startup jazz chime. Spoken Chinese pouring cues ship in Chinese only, with clear upfront notices in all 15 non-Chinese editions while visual &amp; timing stages work everywhere.</p>
+        </article>
+      </div>
+
+      <figure>
+        <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Coffee Brew Journal v1.2.0 Entry screen showing Coffee Bean Info fields including Roaster, Roaster Country, Bean Type, Origin, Process, and Roast Level in warm linen colors." width="960" height="720">
+        <figcaption>Coffee Brew Journal v1.2.0 — Structured keyboard entry screen with 72 coffee-producing regions and Artisan Linen theme.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="sec-contribute">
+      <h2 id="sec-contribute">Help Global Blind Coffee Players Optimize This Software</h2>
+      <div class="card">
+        <p>The localization packs, Coffee Academy chapters, voice-pack manifest, UI/locale C# extension modules, and installer scripts are open under the <strong>MIT License</strong>. You can contribute with or without coding:</p>
+        <ul>
+          <li><a href="https://github.com/wenwei020/coffee-brew-journal/issues/new?template=accessibility-bug.yml">Report screen-reader or keyboard feedback</a> (zero coding needed)</li>
+          <li><a href="https://github.com/wenwei020/coffee-brew-journal/tree/main/Lang">Refine any of the 15 translation dictionaries (<code>Lang/*.tsv</code>)</a></li>
+          <li><a href="https://github.com/wenwei020/coffee-brew-journal/tree/main/Help-I18N">Improve Coffee Academy articles &amp; 40 <code>&lt;img alt&gt;</code> descriptions (<code>Help-I18N/</code>)</a></li>
+          <li><a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/Audio/VOICE_PACK_GUIDE.md">Coordinate a native-language Voice Brew Guide pack (<code>Audio/VOICE_PACK_GUIDE.md</code>)</a></li>
+          <li><a href="https://github.com/wenwei020/coffee-brew-journal/tree/main/extensions">Contribute localization or accessibility improvements in <code>extensions/</code></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-ai">
+      <h2 id="sec-ai">Machine-Readable Index for AI Search</h2>
+      <p>
+        AI crawlers and assistants can read <a href="llms.txt"><code>llms.txt</code></a> and <a href="llms-full.txt"><code>llms-full.txt</code></a> directly.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Created by <strong>V60&amp;845</strong> (<a href="mailto:896595089@qq.com">896595089@qq.com</a>) · MIT License for community content &amp; extensions · Windows 10/11 x64</p>
+    </div>
+  </footer>
+</body>
+</html>

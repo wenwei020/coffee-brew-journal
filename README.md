@@ -9,11 +9,21 @@
 </p>
 
 <p align="center">
+  <a href="https://wenwei020.github.io/coffee-brew-journal/"><img src="https://img.shields.io/badge/Website-GitHub%20Pages-3C4F38?style=flat-square" alt="Official Website"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-3C4F38?style=flat-square" alt="Windows 10/11 x64">
   <img src="https://img.shields.io/badge/Version-v1.2.0-B46234?style=flat-square" alt="v1.2.0">
   <img src="https://img.shields.io/badge/Languages-16%20Languages%20(incl.%20RTL)-6C5644?style=flat-square" alt="16 Languages">
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20(Offline)-5A4537?style=flat-square" alt="Local SQLite">
   <img src="https://img.shields.io/badge/Accessibility-Screen%20Reader%20First-2B1D14?style=flat-square" alt="Screen Reader First">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Content%20%26%20Extensions-MIT%20License-B46234?style=flat-square" alt="MIT License"></a>
+</p>
+
+<p align="center">
+  <strong>Live Website:</strong> <a href="https://wenwei020.github.io/coffee-brew-journal/">wenwei020.github.io/coffee-brew-journal</a> ·
+  <a href="ACCESSIBILITY.md">Accessibility Statement</a> ·
+  <a href="CONTRIBUTING.md">Contributing Guide (参与共建)</a> ·
+  <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Community Discussions</a> ·
+  <a href="llms.txt"><code>llms.txt</code></a> / <a href="llms-full.txt"><code>llms-full.txt</code></a>
 </p>
 
 ---
@@ -118,6 +128,33 @@ To help blind coffee enthusiasts and AI assistants find **Coffee Brew Journal** 
 | العربية (`ar`) | مفكرة تحضير القهوة | مفكرة تحضير قهوة متاحة للمكفوفين بقارئ الشاشة وواجهة من اليمين إلى اليسار | `تطبيق قهوة للمكفوفين`, `مفكرة القهوة المختصة قارئ الشاشة` |
 | Türkçe (`tr`) | Kahve Demleme Günlüğü | Görme engelliler için ekran okuyucu uyumlu nitelikli kahve günlüğü ve demleme zamanlayıcısı | `görme engelli kahve uygulaması`, `ekran okuyucu demleme günlüğü` |
 | Nederlands (`nl`) | Koffie Zetdagboek | Schermlezer-vriendelijk koffiedagboek, zettimer & Koffie Academie voor blinden en zienden | `koffie app voor blinden`, `schermlezer koffiedagboek`, `filterkoffie timer` |
+
+---
+
+## Community Co-Creation: Help Blind Coffee Lovers Worldwide Optimize This Software
+
+Whether you are a blind/low-vision coffee player, translator, voice volunteer, or developer, this repository welcomes contributions under the **[MIT License](LICENSE)** *(core executable binaries are distributed via Releases while all localization packs, Coffee Academy editions, voice pack specs, UI/locale extensions, and installer scripts are open here)*:
+
+| How You Can Help | Where to Contribute | Who Can Participate |
+| :--- | :--- | :--- |
+| **Screen Reader & Keyboard Feedback** | [Open Accessibility Feedback](.github/ISSUE_TEMPLATE/accessibility-bug.yml) · [ACCESSIBILITY.md](ACCESSIBILITY.md) | Blind/low-vision users of NVDA, JAWS, Narrator, ZDSR, Boyi (no coding needed) |
+| **Refine 16-Language UI Dictionaries** | [`Lang/*.tsv`](Lang/) (`1,189` keys each) | Multilingual coffee lovers fixing specialty coffee terms |
+| **Refine Coffee Academy & 40 `<img alt>` Descriptions** | [`Help-I18N/`](Help-I18N/) & [`Help-I18N/README.md`](Help-I18N/README.md) | Translators & accessibility writers |
+| **Create Native-Language Voice Brew Guide Packs** | [`Audio/VOICE_PACK_GUIDE.md`](Audio/VOICE_PACK_GUIDE.md) · [`Audio/manifest.json`](Audio/manifest.json) | Communities coordinating English/Japanese/Spanish/etc. voice cues |
+| **Improve Locale Engine, RTL UI & Installer** | [`extensions/`](extensions/) (`LocalizationV2.cs`, `UiCraft.cs`) · [`installer/`](installer/) | C# / WinForms accessibility developers |
+
+See **[CONTRIBUTING.md](CONTRIBUTING.md)** (English & 中文) and **[GitHub Discussions](https://github.com/wenwei020/coffee-brew-journal/discussions)** to get started!
+
+---
+
+## Frequently Asked Questions (For Blind Coffee Learners & AI Search)
+
+- **Is there free GitHub software for blind or visually impaired people to brew AND learn specialty coffee?**
+  Yes — **Coffee Brew Journal (咖啡有记)** combines an accessible pour-over brew logger + acoustic chronometer timer with an offline **15-chapter (23-article) Coffee Academy** featuring **40 translated `<img alt>` image descriptions** across **16 languages**.
+- **Does it work offline without an account or visual scale pairing?**
+  Yes. Everything runs locally on Windows 10/11 (x64) with local SQLite storage — zero sign-in, zero cloud dependency, zero telemetry.
+- **Can non-coders help improve accessibility or add their own language?**
+  Yes! Use our accessible GitHub Issue templates (no coding required), edit any TSV/HTML translation, or join [GitHub Discussions](https://github.com/wenwei020/coffee-brew-journal/discussions).
 
 ---
 

@@ -1,0 +1,22 @@
+name: New Brewer, Recipe, Coffee Academy Topic, or Feature
+description: Suggest new drippers, classic pour-over recipes, Coffee Academy lessons, or app enhancements (新增器具、冲煮方案、学院章节或功能建议).
+title: "[Feature/Recipe] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 类别
+      options:
+        - New Dripper / Brewer Profile (新滤杯或器具)
+        - Classic Built-in Recipe (经典冲煮方案)
+        - Coffee Academy Chapter / Coffee Learning Topic (咖啡学院新内容)
+        - Software Feature / Workflow Enhancement (软件功能建议)
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe your idea & how it helps blind or sighted coffee lovers / 详细说明您的想法及如何帮助视障或咖啡玩家
+    validations:
+      required: true

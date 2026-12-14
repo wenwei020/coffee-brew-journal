@@ -1,0 +1,5 @@
+tick.wav source: LA2 kitchen clock.ogg
+Source: https://commons.wikimedia.org/wiki/File:LA2_kitchen_clock.ogg
+License: Public domain (Wikimedia Commons metadata checked 2026-09-29)
+The real household clock recording is converted to PCM WAV for local looping playback.
+Post-processing: 80 Hz high-pass, noise gate (threshold -48 dB, ratio 12:1, range 0.08), then +24 dB gain. Measured peak is about -10 dB, keeping the clock slightly below the voice cues while reducing background noise.

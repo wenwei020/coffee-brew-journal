@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Global Blind Coffee Community Discussions / 全球盲人咖啡玩家交流区
+    url: https://github.com/wenwei020/coffee-brew-journal/discussions
+    about: Discuss pour-over techniques dial-ins, screen-reader workflows, Coffee Academy lessons, or coordinate a native Voice Pack.
+  - name: Official Website & 16-Language Guide / 官网与16国语言说明
+    url: https://wenwei020.github.io/coffee-brew-journal/
+    about: Browse full accessible documentation and download releases.

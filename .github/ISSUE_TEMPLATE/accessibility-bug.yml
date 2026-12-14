@@ -1,0 +1,38 @@
+name: Screen Reader & Keyboard Accessibility Feedback
+description: Report focus issues, missing spoken labels, keyboard traps, High Contrast, or RTL alignment issues (无障碍读屏或键盘焦点反馈).
+title: "[Accessibility] "
+labels: ["accessibility", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping make **Coffee Brew Journal (咖啡有记)** effortless with screen readers and keyboards!
+        (感谢帮我们改进读屏与键盘无障碍体验！可以用中文或任何语言填写。)
+  - type: dropdown
+    id: screen_reader
+    attributes:
+      label: Assistive Technology / 正在使用的读屏或辅助工具
+      options:
+        - NVDA
+        - JAWS
+        - Windows Narrator (讲述人)
+        - ZDSR (争渡读屏)
+        - Boyi Screen Reader (保益悦听)
+        - Keyboard only / High Contrast / Magnification
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: language_version
+    attributes:
+      label: UI Language & App Version / 软件语言与版本号
+      placeholder: e.g. English (en), v1.2.0 / 简体中文 v1.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened & what should the screen reader/keyboard do instead? / 遇到了什么问题？期待读屏或键盘如何响应？
+      description: Tell us which screen, tab, dialog, or control had the issue (no coding knowledge required).
+    validations:
+      required: true

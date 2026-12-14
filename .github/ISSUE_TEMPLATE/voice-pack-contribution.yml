@@ -1,0 +1,30 @@
+name: Native-Language Voice Brew Guide Contribution
+description: Propose or coordinate a spoken Voice Brew Guide pack for your language (发起或协作贡献某语种的语音冲煮陪练包).
+title: "[Voice Pack] "
+labels: ["audio", "i18n", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read [`Audio/VOICE_PACK_GUIDE.md`](../../Audio/VOICE_PACK_GUIDE.md) for the verified `2,158`-clip naming convention.
+  - type: input
+    id: language
+    attributes:
+      label: Language Name & Code / 目标语种与语言代码
+      placeholder: "e.g. English (en), Español (es), 日本語 (ja), العربية (ar)"
+    validations:
+      required: true
+  - type: dropdown
+    id: approach
+    attributes:
+      label: Production Approach / 语音包制作方式
+      options:
+        - Natural neural TTS / screen-reader voice
+        - Human voice recording by blind/coffee community volunteers
+        - Translation script preparation only (need voice partner)
+  - type: textarea
+    id: details
+    attributes:
+      label: Notes, Team Members, or Download Link / 语音包说明、成员或下载链接
+    validations:
+      required: true

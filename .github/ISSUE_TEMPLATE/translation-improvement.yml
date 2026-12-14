@@ -1,0 +1,30 @@
+name: Translation & <img alt> Improvement
+description: Suggest better specialty coffee phrasing, fix awkward UI labels, or refine Coffee Academy image alt descriptions (多语言词典、学院文章与无障碍图片描述润色).
+title: "[Translation] "
+labels: ["i18n", "accessibility"]
+body:
+  - type: input
+    id: target_language
+    attributes:
+      label: Target Language Code / 目标语言代码
+      placeholder: "e.g. de, ru, fr, es, pt, ja, ko, el, hi, vi, th, ar, tr, nl, en"
+    validations:
+      required: true
+  - type: dropdown
+    id: location
+    attributes:
+      label: Where does this text appear? / 出现位置
+      options:
+        - Desktop UI / Dropdowns (Lang/*.tsv)
+        - Coffee Academy Article Text (Help-I18N/*)
+        - Coffee Academy Image Accessibility <img alt> Description
+        - Brew Timer / Voice Notice
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Current Text & Suggested Improvement / 原文与建议修改
+      description: Paste the current phrase/description and your more natural specialty-coffee wording.
+    validations:
+      required: true
