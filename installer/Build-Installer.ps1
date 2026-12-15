@@ -19,7 +19,7 @@ $files = @(
     'coffee-brew.db',
     'coffee-brew-en.db'
 )
-$folders = @('Audio', 'Help', 'Help-EN', 'Help-I18N', 'Lang', 'x64')
+$folders = @('Audio', 'Db', 'Help', 'Help-EN', 'Help-I18N', 'Lang', 'x64')
 
 foreach ($required in $files) {
     $source = Join-Path $releaseDir $required
