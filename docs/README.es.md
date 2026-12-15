@@ -71,7 +71,7 @@ Soy **V60&845**, un médico masajista ciego de China cuya vida fuera de la bata 
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">Sitio web</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/es.html">Sitio web</a> ·
   <a href="../ACCESSIBILITY.md">Accesibilidad</a> ·
   <a href="../CONTRIBUTING.md">Contribuir</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Debates</a> ·

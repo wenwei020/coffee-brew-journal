@@ -71,7 +71,7 @@ Je suis **V60&845**, médecin masseur non-voyant originaire de Chine dont la vie
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">Site web</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/fr.html">Site web</a> ·
   <a href="../ACCESSIBILITY.md">Accessibilité</a> ·
   <a href="../CONTRIBUTING.md">Contribuer</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Discussions</a> ·

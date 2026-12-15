@@ -71,7 +71,7 @@ Ben **V60&845**; Çin'den görme engelli bir masaj hekimiyim. Beyaz önlüğü �
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">Web Sitesi</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/tr.html">Web Sitesi</a> ·
   <a href="../ACCESSIBILITY.md">Erişilebilirlik</a> ·
   <a href="../CONTRIBUTING.md">Katkıda Bulun</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Tartışmalar</a> ·

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سجل تحضير القهوة · Coffee Brew Journal — دوّن هذا الفنجان، واحتفظ بالعبق للقادم</title>
+  <meta name="description" content="سجل تحضير القهوة (Coffee Brew Journal) يجمع تفاصيل حبوب القهوة، وطرق التحضير، والتقييمات، وانطباعات التذوّق في مفكرة هادئة لسطح المكتب — ليساعدك على توثيق هذا الفنجان بوضوح، وترك مفاتيح موثوقة لفنجانك القادم.">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="سجل تحضير القهوة · Coffee Brew Journal — دوّن هذا الفنجان، واحتفظ بالعبق للقادم">
+  <meta property="og:description" content="سجل تحضير القهوة (Coffee Brew Journal) يجمع تفاصيل حبوب القهوة، وطرق التحضير، والتقييمات، وانطباعات التذوّق في مفكرة هادئة لسطح المكتب — ليساعدك على توثيق هذا الفنجان بوضوح، وترك مفاتيح موثوقة لفنجانك القادم.">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "سجل تحضير القهوة · Coffee Brew Journal",
+  "description": "سجل تحضير القهوة (Coffee Brew Journal) يجمع تفاصيل حبوب القهوة، وطرق التحضير، والتقييمات، وانطباعات التذوّق في مفكرة هادئة لسطح المكتب — ليساعدك على توثيق هذا الفنجان بوضوح، وترك مفاتيح موثوقة لفنجانك القادم.",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/ar.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "ar",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="سجل تحضير القهوة — دوّن هذا الفنجان، واحتفظ بالعبق للقادم" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>سجل تحضير القهوة · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>دوّن هذا الفنجان، واحتفظ بالعبق للقادم</strong><br>
+        Windows 10 / 11 (64-bit) · 16 لغة · مجاني ويعمل دون اتصال
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">تنزيل الإصدار v1.2.0 (مثبّت EXE وحزمة محمولة ZIP)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><strong>العربية</strong></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">لمحة عن البرنامج — خيوطٌ من هذا الفنجان، للفنجان القادم</h2>
+      <p><strong>سجل تحضير القهوة (Coffee Brew Journal)</strong> يجمع تفاصيل حبوب القهوة، وطرق التحضير، والتقييمات، وانطباعات التذوّق في مفكرة هادئة لسطح المكتب — ليساعدك على توثيق <em>هذا</em> الفنجان بوضوح، وترك مفاتيح موثوقة لفنجانك <em>القادم</em>.</p>
+
+      <article class="card">
+        <h3>1. سجّل أصل كل حبة قهوة</h3>
+        <p>احفظ بلد المنشأ، والصنف، وطريقة المعالجة، ودرجة التحميص مع كل عملية تحضير، لتتمكن من الرجوع إليها لاحقاً ومعرفة ما يُظهر أجمل ما في كل كيس من البن.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="شاشة إدخال بيانات حبوب القهوة في سجل تحضير القهوة" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. مصمّم لكل أداة تحضير، ومرحّب بالمبتدئين</h3>
+        <p>اختر أداة التحضير الخاصة بك ليوفّر لك سجل تحضير القهوة معايير الاستخلاص المناسبة، والتقييمات، وملاحظات التذوّق، وتذكيراتٍ لتعديلك القادم. هل بدأت رحلتك للتو؟ تمنحك قوائم الحبوب المدمجة والوصفات الجاهزة نقطة انطلاق واضحة بعيداً عن الصفحة البيضاء — قارِن، وجرّب، واكتشف ذوقك خطوةً بخطوة.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="شاشة معايير أدوات التحضير والوصفات الكلاسيكية" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. اتّبع إيقاع كل صبّة</h3>
+        <p>اختر حبوبك وأداتك، ثم افتح <strong>دليل التحضير</strong>. تبدأ ساعة الإيقاف بالعد من اللحظة الأولى وحتى النهاية لتُرشدك مرحلةً بمرحلة — من التخمير الأوّلي والصبّات المتتابعة حتى الختام — فتقضي جهداً أقل في مراقبة الساعة، وتمنح تركيزاً أكبر للاستمتاع بانسياب الماء والعبق والنكهة.</p>
+        <blockquote><em>ملاحظة حول لغة التوجيه الصوتي:</em> التوجيهات الصوتية المنطوقة أثناء الصب مسجّلة حالياً باللغة الصينية فقط، بينما تعمل مؤقّتات المراحل والإشارات الصوتية الزمنية في جميع اللغات الـ 16.</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="شاشة دليل التحضير وساعة التوقيت والجدول الزمني للمراحل" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. ابحث، قارِن، شارِك، واحفظ نسخة احتياطية</h3>
+        <p>اعثر على تحضيراتك السابقة في أي وقت عبر البحث بالكلمات المفتاحية والتصفية متعددة المعايير، وحدّد عدة سجلات لمقارنة الطرق والنكهات جنباً إلى جنب، وانسخ أي وصفة ترضيك كنص طبيعي واضح لمشاركتها مع الأصدقاء، كما يمكنك أخذ نسخة احتياطية أو الاستيراد عبر الأجهزة مع حماية تلقائية من التكرار.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="شاشة مقارنة سجل التحضير والنسخ الاحتياطي" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. أكاديمية القهوة المدمجة</h3>
+        <p>استكشف خلاصة سنوات من التأمّلات العملية في التحضير داخل <strong>أكاديمية القهوة</strong> المدمجة — وتشمل حبوب القهوة، وأقماع الترشيح والفلاتر، ودرجة حرارة الماء، ودرجة الطحن، وإيقاع الصب، بالإضافة إلى الفرنش برس، وأداة الغمر، والأيروبريس، وإبريق الموكا، والتقطير البارد — مع مقالات مصوّرة، ووصفات للمبتدئين، وأوصاف صور مترجمة لقارئات الشاشة بجميع اللغات الـ 16.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="شاشة أكاديمية القهوة المدمجة" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>المنصّة المدعومة واللغات الـ 16</h3>
+        <ul>
+          <li><strong>نظام Windows:</strong> مبني لنظامي <strong>Windows 10 / Windows 11 (64-bit)</strong>، ويعمل محلياً بالكامل دون اتصال بالإنترنت، مع دعم كامل للتنقل بلوحة المفاتيح وقارئات الشاشة.</li>
+          <li><strong>16 لغة:</strong> يتعرّف تلقائياً على لغة النظام عبر <strong>16 لغة</strong> (<code>English</code>، <code>简体中文</code>، <code>Русский</code>، <code>Deutsch</code>، <code>Français</code>، <code>Português</code>، <code>Español</code>، <code>日本語</code>، <code>한국어</code>، <code>Ελληνικά</code>، <code>हिन्दी</code>، <code>Tiếng Việt</code>، <code>ไทย</code>، <code>العربية (RTL)</code>، <code>Türkçe</code>، <code>Nederlands</code>)، ويعود بسلاسة إلى الإنجليزية عند عدم دعم لغة النظام.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">عن المؤلف</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="رسم توضيحي بألوان مائية لطبيب التدليك الصيني الكفيف V60&amp;845 وهو يرتدي المعطف الأبيض ونظارة شمسية داكنة ويصب الماء من إبريق ذي عنق معقوف في قمع V60 بجانب نظام صوتي Hi-Fi بالصمامات المفرغة." width="240" height="360">
+        </figure>
+        <p>أنا <strong>V60&amp;845</strong>، طبيب تدليك علاجي كفيف من الصين، اختُصرت متع حياتي خارج المعطف الأبيض في شغفين: تحضير القهوة، والاستمتاع بأنظمة الصوت عالية الدقة (Hi-Fi). دخلتُ عالم القهوة قبل سنوات بفضل كيس بنٍ أهداني إياه صديق، وأدركتُ سريعاً أن النكهات التي لا تُنسى لا يمكن الاعتماد في حفظها على الذاكرة وحدها؛ وحين لم أجد سوى القليل من سجلات القهوة التي تجمع بين شمولية التفاصيل وسهولة الوصول لقارئات الشاشة، استعنتُ بالبرمجة المدعومة بالذكاء الاصطناعي لبناء <strong>سجل تحضير القهوة</strong> لتحضيراتي الخاصة، ولكل عشاق القهوة المستعدين لخوض هذه التجربة.</p>
+        <blockquote><em>«ما إن ينتهي الفنجان حتى يتلاشى عبقه، لكن العناية التي دوّنّاها تبقى. أتمنى أن يساعدك سجل تحضير القهوة على الاحتفاظ بالفنجان الذي تحب — وأن يهديك برفقٍ نحو فنجانٍ قادمٍ أروع.»</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/ar.html">الموقع الرسمي</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">إمكانية الوصول</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">المساهمة</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">النقاشات</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">رخصة MIT</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

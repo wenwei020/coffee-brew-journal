@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>咖啡有记 · Coffee Brew Journal — 记下这一杯，留住下一次的香气</title>
+  <meta name="description" content="《咖啡有记》 用于清晰记录咖啡豆信息、冲煮方法、评分与品尝感受——帮你把“这一杯”的味道留下来，也为“下一杯”冲出更合心意的风味留下线索。">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="咖啡有记 · Coffee Brew Journal — 记下这一杯，留住下一次的香气">
+  <meta property="og:description" content="《咖啡有记》 用于清晰记录咖啡豆信息、冲煮方法、评分与品尝感受——帮你把“这一杯”的味道留下来，也为“下一杯”冲出更合心意的风味留下线索。">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "咖啡有记 · Coffee Brew Journal",
+  "description": "《咖啡有记》 用于清晰记录咖啡豆信息、冲煮方法、评分与品尝感受——帮你把“这一杯”的味道留下来，也为“下一杯”冲出更合心意的风味留下线索。",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/zh.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "zh",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="咖啡有记 —— 记下这一杯，留住下一次的香气" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>咖啡有记 · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>记下这一杯，留住下一次的香气</strong><br>
+        支持 Windows 10 / 11（64位）· 内置全球 16 种语言 · 免费本地离线
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">下载 v1.2.0 安装程序与便携包</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><strong>简体中文</strong></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">软件简介 —— 记下一杯，也为下一杯留点线索</h2>
+      <p><strong>《咖啡有记》</strong> 用于清晰记录咖啡豆信息、冲煮方法、评分与品尝感受——帮你把“这一杯”的味道留下来，也为“下一杯”冲出更合心意的风味留下线索。</p>
+
+      <article class="card">
+        <h3>1. 先把豆子的来历记清楚</h3>
+        <p>产地、品类、处理方法、烘焙程度等信息，都可以与冲煮过程一起保存，方便日后随时翻阅对照。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/ui-01-entry.png" alt="咖啡有记 录入咖啡豆界面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. 换了器具，也有相应的记录方式，不必从一片空白开始</h3>
+        <p>选择制作器具，软件会提供相应的参数，供你详细记录冲煮过程、打分和品尝感受，并记下下次想调整的地方。软件内还预置了丰富的咖啡豆信息与经典冲煮方案，帮助初学者认识常见做法，边冲边找到喜欢的口味。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/ui-02-detail.png" alt="咖啡有记 器具参数与方案界面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. 把握每一段注水的节奏</h3>
+        <p>选好豆子和器具，打开“冲煮向导”。秒表从开始冲煮时启动并按阶段提示进程，全程配有中文语音手法引导，陪你从闷蒸、分段注水一直做到收尾——少一点手忙脚乱，多一分专心感受水流、香气和风味变化。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/ui-03-timer.png" alt="咖啡有记 冲煮向导计时台界面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. 找得回来、比得出、传得开、换机也能接着记</h3>
+        <p>通过关键词搜索和条件筛选随时找回过往记录；多选几条便可并排比较做法与口感，寻找参数和风味之间的联系；满意的方案还能一键复制成自然语言文本分享给亲友，也支持导出备份并在新电脑导入时自动去重。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/ui-04-history.png" alt="咖啡有记 历史与管理界面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. 内置《咖啡学院》</h3>
+        <p>收录作者多年来探索咖啡的足迹与图文心得——从认识咖啡豆、选用滤杯和滤纸、调整水温研磨与注水节奏，到法压壶、聪明杯、爱乐压、摩卡壶与冰滴壶实战，把同一包豆子换杯换法后的点滴体会，连同新手可直接照做的参考方案，慢慢讲给你听。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/ui-05-academy.png" alt="咖啡有记 咖啡学院界面" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>适用平台与 16 种语言</h3>
+        <ul>
+          <li><strong>适用于 Windows</strong>：支持 <strong>Windows 10 / Windows 11（64位）</strong>，纯本地离线运行，支持全键盘与读屏无障碍操作。</li>
+          <li><strong>16 种语言</strong>：软件界面与咖啡学院支持 <strong>全球 16 种语言</strong>（简体中文、English、Русский、Deutsch、Français、Português、Español、日本語、한국어、Ελληνικά、हिन्दी、Tiếng Việt、ไทย、العربية（RTL）、Türkçe、Nederlands），启动自动匹配系统语言（不支持的环境默认英文；语音冲煮向导当前仅开放中文版）。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">关于作者</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="暖色水彩插画：一位穿白大褂、戴黑色墨镜的盲人按摩医师正用细口壶向 V60 滤杯注水手冲咖啡，背景木架上可见电子管 HI-FI 音响。" width="240" height="360">
+        </figure>
+        <p>我是 <strong>V60&amp;845</strong>，一名来自中国的盲人主治按摩医师；脱下白大褂后，生活里的爱好慢慢精简成了两件事：做咖啡，和玩 HI-FI 音响。多年前朋友送来一包咖啡豆带我入了坑；因为好喝的那一杯不能只靠记性，市面又难找参数全面且符合无障碍要求的记录工具，我便借助 AI 编程做了这款《咖啡有记》——先解决了自己的需要，也想给愿意一起探索咖啡的朋友一点帮助。</p>
+        <blockquote><em>“一杯咖啡喝完，香气会散，记下的心意却还在。愿咖啡有记帮你留住满意的这一杯，也陪你慢慢找到更合心意的下一杯。”</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/zh.html">官网</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">无障碍声明</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">参与共建</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">讨论区</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">MIT 协议</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

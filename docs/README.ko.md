@@ -71,7 +71,7 @@
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">웹사이트</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/ko.html">웹사이트</a> ·
   <a href="../ACCESSIBILITY.md">접근성 안내</a> ·
   <a href="../CONTRIBUTING.md">기여하기</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">토론방</a> ·

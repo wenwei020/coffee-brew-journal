@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кофейный дневник · Coffee Brew Journal — Запишите эту чашку — сохраните аромат для следующей</title>
+  <meta name="description" content="Coffee Brew Journal бережно хранит данные о кофейном зерне, способах заваривания, оценках и вкусовых впечатлениях в одном спокойном настольном дневнике — помогая точно запечатлеть эту чашку и оставить надёжные ориентиры для следующей.">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Кофейный дневник · Coffee Brew Journal — Запишите эту чашку — сохраните аромат для следующей">
+  <meta property="og:description" content="Coffee Brew Journal бережно хранит данные о кофейном зерне, способах заваривания, оценках и вкусовых впечатлениях в одном спокойном настольном дневнике — помогая точно запечатлеть эту чашку и оставить надёжные ориентиры для следующей.">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Кофейный дневник · Coffee Brew Journal",
+  "description": "Coffee Brew Journal бережно хранит данные о кофейном зерне, способах заваривания, оценках и вкусовых впечатлениях в одном спокойном настольном дневнике — помогая точно запечатлеть эту чашку и оставить надёжные ориентиры для следующей.",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/ru.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "ru",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="Кофейный дневник (Coffee Brew Journal) — Запишите эту чашку, сохраните аромат для следующей" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>Кофейный дневник · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>Запишите эту чашку — сохраните аромат для следующей</strong><br>
+        Windows 10 / 11 (64-bit) · 16 языков · Бесплатно и офлайн
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">Скачать v1.2.0 (Установщик EXE и Portable ZIP)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><strong>Русский</strong></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">О программе — подсказки от этой чашки для следующей</h2>
+      <p><strong>Coffee Brew Journal</strong> бережно хранит данные о кофейном зерне, способах заваривания, оценках и вкусовых впечатлениях в одном спокойном настольном дневнике — помогая точно запечатлеть <em>эту</em> чашку и оставить надёжные ориентиры для <em>следующей</em>.</p>
+
+      <article class="card">
+        <h3>1. Фиксируйте происхождение каждого зерна</h3>
+        <p>Сохраняйте происхождение, категорию, способ обработки и степень обжарки вместе с каждой заваркой, чтобы легко возвращаться к записям и видеть, что лучше всего раскрывает конкретную пачку.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Экран добавления зерна в Coffee Brew Journal" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. Настроено под каждый способ, дружелюбно к новичкам</h3>
+        <p>Выберите устройство для заваривания, и Coffee Brew Journal предложит подходящие параметры экстракции, оценки, дескрипторы вкуса и заметки для следующей корректировки. Только начинаете путь в кофе? Встроенный каталог зёрен и готовые классические рецепты избавят от чистого листа — сравнивайте, экспериментируйте и шаг за шагом находите свой идеальный вкус.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="Параметры заваривания и классические рецепты" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. Ведите каждый пролив в нужном ритме</h3>
+        <p>Выберите зерно и способ заваривания, а затем откройте <strong>Гид по завариванию</strong> (Brew Guide). Секундомер ведёт отсчёт от старта до финиша и сопровождает вас этап за этапом — от предсмачивания (блуминга) и последовательных проливов до завершения — чтобы вы меньше отвлекались на часы и больше внимания уделяли потоку воды, аромату и раскрытию вкуса.</p>
+        <blockquote><em>Примечание о языке голосового сопровождения:</em> озвученные голосовые подсказки по проливу на данный момент записаны <strong>только на китайском языке</strong>; таймер этапов и звуковые сигналы времени работают на всех 16 языках.</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="Таймер и поэтапная шкала Гида по завариванию" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. Ищите, сравнивайте, делитесь и создавайте резервные копии</h3>
+        <p>Находите прошлые заваривания в любой момент через поиск по ключевым словам и фильтры по нескольким параметрам, выбирайте несколько записей для сравнения рецептов и вкуса бок о бок, копируйте удачный рецепт как связный текст для друзей, а также делайте резервные копии или переносите данные между компьютерами с автоматической защитой от дубликатов.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="Сравнение истории завариваний и резервное копирование" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. Встроенная «Кофейная академия»</h3>
+        <p>Изучайте многолетний практический опыт во встроенном разделе <strong>Кофейная академия</strong> (Coffee Academy) — о зёрнах, воронках и фильтрах, температуре воды, помоле, ритме пролива, а также о френч-прессе, иммерсионной воронке Switch, аэропрессе, гейзерной кофеварке (мока) и колд-дрипе в формате иллюстрированных эссе, базовых рецептов и переведённых описаний изображений для скринридеров на всех 16 языках.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="Встроенная Кофейная академия" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>Платформа и 16 языков</h3>
+        <ul>
+          <li><strong>Windows:</strong> Создано для <strong>Windows 10 / Windows 11 (64-bit)</strong>, работает полностью локально и офлайн, поддерживает управление с клавиатуры и программы экранного доступа.</li>
+          <li><strong>16 языков:</strong> Автоматически определяет язык системы среди <strong>16 языков</strong> (<code>English</code>, <code>简体中文</code>, <code>Русский</code>, <code>Deutsch</code>, <code>Français</code>, <code>Português</code>, <code>Español</code>, <code>日本語</code>, <code>한국어</code>, <code>Ελληνικά</code>, <code>हिन्दी</code>, <code>Tiếng Việt</code>, <code>ไทย</code>, <code>العربية (RTL)</code>, <code>Türkçe</code>, <code>Nederlands</code>) и аккуратно переключается на английский, если язык системы не поддерживается.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">Об авторе</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="Акварельная иллюстрация: незрячий китайский врач-массажист V60&amp;845 в белом халате и тёмных очках проливает воду из чайника с гусиным носиком в воронку V60 рядом с ламповой Hi-Fi аудиосистемой." width="240" height="360">
+        </figure>
+        <p>Меня зовут <strong>V60&amp;845</strong>, я незрячий врач-массажист из Китая, и за пределами врачебного кабинета в моей жизни остались две главные радости: приготовление кофе и ламповый Hi-Fi звук. Много лет назад друг привёл меня в мир кофе одной пачкой зерна, и я понял, что запоминающиеся вкусы нельзя доверять одной памяти — а не найдя дневника, который был бы одновременно достаточно подробным и удобным для скринридеров, я обратился к ИИ-программированию и создал <strong>Coffee Brew Journal</strong> для собственных завариваний и для всех любителей кофе, готовых к новым открытиям.</p>
+        <blockquote><em>«Чашка выпита, и аромат рассеивается, но забота, которую мы записали, остаётся. Пусть Coffee Brew Journal поможет вам сохранить любимую чашку — и бережно направит к ещё более вкусной следующей».</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/ru.html">Сайт</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">Доступность</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">Участие в проекте</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Обсуждения</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">Лицензия MIT</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

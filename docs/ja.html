@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>コーヒー抽出日誌 · Coffee Brew Journal — この一杯を記し、次の一杯に香りを残す</title>
+  <meta name="description" content="Coffee Brew Journal（コーヒー抽出日誌） は、コーヒー豆の情報、抽出レシピ、評価、テイスティングノートを静かなデスクトップ日誌にすっきり記録するアプリです。「この一杯」の味わいを確かな言葉で残し、理想の「次の一杯」へとつなぐ手がかりを届けます。">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="コーヒー抽出日誌 · Coffee Brew Journal — この一杯を記し、次の一杯に香りを残す">
+  <meta property="og:description" content="Coffee Brew Journal（コーヒー抽出日誌） は、コーヒー豆の情報、抽出レシピ、評価、テイスティングノートを静かなデスクトップ日誌にすっきり記録するアプリです。「この一杯」の味わいを確かな言葉で残し、理想の「次の一杯」へとつなぐ手がかりを届けます。">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "コーヒー抽出日誌 · Coffee Brew Journal",
+  "description": "Coffee Brew Journal（コーヒー抽出日誌） は、コーヒー豆の情報、抽出レシピ、評価、テイスティングノートを静かなデスクトップ日誌にすっきり記録するアプリです。「この一杯」の味わいを確かな言葉で残し、理想の「次の一杯」へとつなぐ手がかりを届けます。",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/ja.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="Coffee Brew Journal（コーヒー抽出日誌）— この一杯を記し、次の一杯に香りを残す" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>コーヒー抽出日誌 · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>この一杯を記し、次の一杯に香りを残す</strong><br>
+        Windows 10 / 11（64ビット）対応 · 全16言語収録 · 無料・完全オフライン
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">v1.2.0 をダウンロード（インストーラー EXE &amp; ポータブル ZIP）</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><strong>日本語</strong></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">ソフトウェア概要 — この一杯から、次の一杯への手がかりを</h2>
+      <p><strong>Coffee Brew Journal（コーヒー抽出日誌）</strong> は、コーヒー豆の情報、抽出レシピ、評価、テイスティングノートを静かなデスクトップ日誌にすっきり記録するアプリです。「この一杯」の味わいを確かな言葉で残し、理想の「次の一杯」へとつなぐ手がかりを届けます。</p>
+
+      <article class="card">
+        <h3>1. すべての豆の来歴を丁寧に記録</h3>
+        <p>生産地や品種、精製方法、焙煎度を抽出記録と一緒に保存できます。同じ豆をもう一度手に取ったときも、どんな条件が心地よい一杯を生んだのかをすぐに振り返れます。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Coffee Brew Journal コーヒー豆登録画面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. 器具ごとに寄り添い、初心者にもやさしい設計</h3>
+        <p>使用する抽出器具を選ぶと、それに合わせた抽出パラメーターや評価項目、テイスティングメモ、次回の調整メモまで記録できます。これから始める方も、内蔵されたコーヒー豆カタログと定番レシピから気軽にスタート可能。白紙の前で迷うことなく、飲み比べや試行錯誤を重ねながら自分だけの好みを見つけられます。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="抽出器具パラメーターと定番レシピテンプレート画面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. リズムに合わせて、ひと注ぎごとに寄り添う</h3>
+        <p>豆と器具を選んだら<strong>抽出ガイド</strong>を開きましょう。ストップウォッチが抽出の始まりから終わりまでを計測し、蒸らしから分割注水、仕上げの落とし切りまでステップごとに案内します。時計ばかりを追う手間を減らし、お湯の落ちる様子や立ちのぼる香り、味わいの変化にじっくり向き合えます。</p>
+        <blockquote><em>音声ガイダンスの言語について：</em> 音声による注水ガイドは現在<strong>中国語のみ</strong>の収録となっておりますが、各工程のタイマー計測と音響クロック合図は全16言語でご利用いただけます。</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="抽出ガイドのクロノメーターとステージタイムライン画面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. 検索・比較・共有・バックアップ</h3>
+        <p>過去の抽出記録はキーワード検索や複数条件の絞り込みでいつでも呼び出せます。気になる記録を複数選んで淹れ方や風味を並べて比較したり、お気に入りのレシピを自然な文章としてコピーして友人に共有したり、自動重複保護付きで別のPCへバックアップ・インポートしたりできます。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="抽出履歴の比較とバックアップ管理画面" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. 内蔵「コーヒー学院」</h3>
+        <p>長年の抽出実践から生まれた知見をまとめた<strong>コーヒー学院</strong>をアプリ内に収録。コーヒー豆の基礎からドリッパーとペーパーフィルターの選び方、湯温・挽き目・注湯のリズム、さらにフレンチプレス、浸漬式スイッチ、エアロプレス、マキネッタ（モカポット）、水出し（コールドドリップ）まで、図解入りのエッセイや初心者向けレシピとともに、全16言語に翻訳されたスクリーンリーダー向け画像解説も備えています。</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="内蔵のコーヒー学院画面" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>対応環境と16言語サポート</h3>
+        <ul>
+          <li><strong>Windows：</strong> <strong>Windows 10 / Windows 11（64ビット）</strong> 向けに開発され、ローカルで完全オフライン動作します。キーボード操作およびスクリーンリーダーに対応しています。</li>
+          <li><strong>16言語対応：</strong> <strong>全16言語</strong>（<code>English</code>、<code>简体中文</code>、<code>Русский</code>、<code>Deutsch</code>、<code>Français</code>、<code>Português</code>、<code>Español</code>、<code>日本語</code>、<code>한국어</code>、<code>Ελληνικά</code>、<code>हिन्दी</code>、<code>Tiếng Việt</code>、<code>ไทย</code>、<code>العربية (RTL)</code>、<code>Türkçe</code>、<code>Nederlands</code>）のシステム言語を自動検出し、未対応の環境では英語にフォールバックします。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">作者について</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="白い診察着と濃いサングラスを身につけた中国人の視覚障害マッサージ医師 V60&amp;845 が、真空管 Hi-Fi オーディオの傍らで細口ケトルから V60 ドリッパーへお湯を注ぐ姿を描いた水彩イラスト。" width="240" height="360">
+        </figure>
+        <p>私は中国でマッサージ医師として働く全盲の <strong>V60&amp;845</strong> です。白衣を脱いだあとの日々の楽しみは、いつしか「コーヒーを淹れること」と「Hi-Fiオーディオを聴くこと」のふたつだけになりました。数年前に友人から贈られたひと袋の豆をきっかけにコーヒーの世界へ魅了されましたが、忘れがたい一杯の味わいは記憶だけに頼りきれないと気づきました。ところが、記録項目が充実していてなおかつスクリーンリーダーでも快適に使えるコーヒー日誌はほとんど見つからず、AI支援コーディングの力を借りて <strong>Coffee Brew Journal</strong> を自ら開発しました。まずは自分の日々の抽出のために、そしてこれからコーヒーの世界へ飛び込もうとする仲間たちのために。</p>
+        <blockquote><em>「一杯を飲み終えれば香りは薄れてゆきますが、記した思いと手間は残ります。Coffee Brew Journal が、あなたの愛する一杯をそっと留め、さらに心地よい次の一杯へと優しく導いてくれますように。」</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/ja.html">公式サイト</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">アクセシビリティ</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">コントリビュート</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">ディスカッション</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">MIT ライセンス</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

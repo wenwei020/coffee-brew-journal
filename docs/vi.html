@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhật Ký Pha Cà Phê · Coffee Brew Journal — Ghi Lại Tách Này, Giữ Trọn Hương Thơm Cho Tách Sau</title>
+  <meta name="description" content="Nhật Ký Pha Cà Phê (Coffee Brew Journal) lưu giữ thông tin hạt cà phê, phương pháp pha chế, điểm đánh giá và cảm nhận hương vị trong một cuốn nhật ký tĩnh lặng trên máy tính—giúp bạn ghi trọn vẹn tách cà phê hôm nay và để lại những manh mối đáng tin cậy cho tách tiếp theo.">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nhật Ký Pha Cà Phê · Coffee Brew Journal — Ghi Lại Tách Này, Giữ Trọn Hương Thơm Cho Tách Sau">
+  <meta property="og:description" content="Nhật Ký Pha Cà Phê (Coffee Brew Journal) lưu giữ thông tin hạt cà phê, phương pháp pha chế, điểm đánh giá và cảm nhận hương vị trong một cuốn nhật ký tĩnh lặng trên máy tính—giúp bạn ghi trọn vẹn tách cà phê hôm nay và để lại những manh mối đáng tin cậy cho tách tiếp theo.">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Nhật Ký Pha Cà Phê · Coffee Brew Journal",
+  "description": "Nhật Ký Pha Cà Phê (Coffee Brew Journal) lưu giữ thông tin hạt cà phê, phương pháp pha chế, điểm đánh giá và cảm nhận hương vị trong một cuốn nhật ký tĩnh lặng trên máy tính—giúp bạn ghi trọn vẹn tách cà phê hôm nay và để lại những manh mối đáng tin cậy cho tách tiếp theo.",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/vi.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "vi",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="Nhật Ký Pha Cà Phê — Ghi Lại Tách Này, Giữ Trọn Hương Thơm Cho Tách Sau" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>Nhật Ký Pha Cà Phê · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>Ghi Lại Tách Này, Giữ Trọn Hương Thơm Cho Tách Sau</strong><br>
+        Windows 10 / 11 (64-bit) · 16 Ngôn Ngữ · Miễn Phí &amp; Ngoại Tuyến
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">Tải xuống v1.2.0 (Bộ cài EXE &amp; Bản Portable ZIP)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><strong>Tiếng Việt</strong></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">Tổng Quan Phần Mềm — Manh Mối Từ Tách Này, Cho Tách Tiếp Theo</h2>
+      <p><strong>Nhật Ký Pha Cà Phê (Coffee Brew Journal)</strong> lưu giữ thông tin hạt cà phê, phương pháp pha chế, điểm đánh giá và cảm nhận hương vị trong một cuốn nhật ký tĩnh lặng trên máy tính—giúp bạn ghi trọn vẹn <em>tách cà phê hôm nay</em> và để lại những manh mối đáng tin cậy cho <em>tách tiếp theo</em>.</p>
+
+      <article class="card">
+        <h3>1. Ghi Lại Nguồn Gốc Từng Loại Hạt</h3>
+        <p>Lưu lại vùng trồng, giống hạt, phương pháp sơ chế và mức độ rang cùng với mỗi lần pha để bạn dễ dàng tra cứu và nhận ra điều gì làm nên nét hay của từng túi cà phê.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Giao diện nhập thông tin hạt cà phê trong Coffee Brew Journal" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. Tương Thích Mọi Dụng Cụ Pha, Thân Thiện Với Người Mới</h3>
+        <p>Chọn dụng cụ pha của bạn, Coffee Brew Journal sẽ gợi ý bộ thông số chiết xuất tương ứng, thang điểm đánh giá, ghi chú hương vị và lời nhắc cho lần tinh chỉnh tiếp theo. Bạn mới bắt đầu? Kho dữ liệu hạt cà phê tích hợp sẵn cùng các công thức pha chế chuẩn mực giúp bạn không phải khởi đầu từ trang giấy trắng—hãy so sánh, thử nghiệm và dần khám phá gu thưởng thức của riêng mình.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="Thông số dụng cụ pha và các công thức mẫu kinh điển" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. Bắt Nhịp Từng Dòng Rót</h3>
+        <p>Chọn loại hạt và dụng cụ, sau đó mở <strong>Hướng Dẫn Pha Chế (Brew Guide)</strong>. Đồng hồ bấm giờ sẽ đếm từ đầu đến cuối và dẫn dắt bạn qua từng giai đoạn—từ bước ủ nở, các lần rót nối tiếp nhau cho đến khi kết thúc—để bạn bớt bận tâm canh đồng hồ và dành trọn sự chú tâm cảm nhận dòng nước, hương thơm cùng biến chuyển hương vị.</p>
+        <blockquote><em>Lưu ý về ngôn ngữ hướng dẫn giọng nói:</em> Lời nhắc rót nước bằng giọng nói hiện mới chỉ được thu âm bằng <strong>tiếng Trung</strong>; tính năng đếm thời gian theo giai đoạn và tín hiệu âm thanh báo nhịp hoạt động đầy đủ trên cả 16 ngôn ngữ.</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="Đồng hồ bấm giờ và mốc thời gian theo giai đoạn trong Hướng Dẫn Pha Chế" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. Tìm Kiếm, So Sánh, Chia Sẻ &amp; Sao Lưu</h3>
+        <p>Tìm lại các lần pha trước bất cứ lúc nào nhờ tìm kiếm từ khóa và bộ lọc đa tiêu chí; chọn nhiều bản ghi để đặt cạnh nhau so sánh cách pha và hương vị; sao chép công thức ưng ý thành văn bản tự nhiên để chia sẻ với bạn bè, đồng thời sao lưu hoặc nhập dữ liệu sang máy tính khác với cơ chế tự động chống trùng lặp.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="So sánh lịch sử pha chế và sao lưu dữ liệu" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. Học Viện Cà Phê Tích Hợp Sẵn</h3>
+        <p>Khám phá những chiêm nghiệm thực tế qua nhiều năm pha chế ngay trong <strong>Học Viện Cà Phê</strong> tích hợp sẵn—từ hiểu về hạt cà phê, phễu lọc và giấy lọc, nhiệt độ nước, cỡ xay, nhịp rót, cho đến French Press, Immersion Switch, AeroPress, bình Moka và Cold Drip qua các bài viết minh họa, công thức cho người mới cùng phần mô tả hình ảnh đã được dịch cho trình đọc màn hình ở cả 16 ngôn ngữ.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="Học Viện Cà Phê tích hợp sẵn trong ứng dụng" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>Nền Tảng &amp; 16 Ngôn Ngữ</h3>
+        <ul>
+          <li><strong>Windows:</strong> Thiết kế cho <strong>Windows 10 / Windows 11 (64-bit)</strong>, chạy hoàn toàn ngoại tuyến trên máy cá nhân, hỗ trợ điều khiển bằng bàn phím và trình đọc màn hình.</li>
+          <li><strong>16 Ngôn Ngữ:</strong> Tự động nhận diện ngôn ngữ hệ thống trong <strong>16 ngôn ngữ</strong> (<code>English</code>, <code>简体中文</code>, <code>Русский</code>, <code>Deutsch</code>, <code>Français</code>, <code>Português</code>, <code>Español</code>, <code>日本語</code>, <code>한국어</code>, <code>Ελληνικά</code>, <code>हिन्दी</code>, <code>Tiếng Việt</code>, <code>ไทย</code>, <code>العربية (RTL)</code>, <code>Türkçe</code>, <code>Nederlands</code>), tự động chuyển về tiếng Anh nếu ngôn ngữ hệ thống chưa được hỗ trợ.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">Về Tác Giả</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="Tranh màu nước minh họa bác sĩ bấm huyệt khiếm thị người Trung Quốc V60&amp;845 trong chiếc áo blouse trắng và kính râm tối màu, đang dùng ấm cổ ngỗng rót nước vào phễu lọc V60 bên cạnh dàn âm thanh Hi-Fi đèn điện tử." width="240" height="360">
+        </figure>
+        <p>Tôi là <strong>V60&amp;845</strong>, một bác sĩ bấm huyệt khiếm thị đến từ Trung Quốc; cuộc sống sau khi cởi bỏ chiếc áo blouse trắng dần tinh giản lại chỉ còn hai niềm vui: pha cà phê và thưởng thức âm thanh Hi-Fi. Bén duyên với cà phê nhiều năm trước từ một túi hạt được người bạn tặng, tôi nhận ra những hương vị đáng nhớ không thể chỉ phó mặc cho trí nhớ—và khi thấy rất ít ứng dụng ghi chép vừa đủ chi tiết lại vừa tương thích tốt với trình đọc màn hình, tôi đã tìm đến lập trình có sự hỗ trợ của AI để xây dựng <strong>Coffee Brew Journal</strong>, trước là phục vụ những tách cà phê của chính mình, và cũng để gửi gắm đến những người bạn đồng điệu đang sẵn sàng bước vào thế giới cà phê.</p>
+        <blockquote><em>"Khi một tách cà phê cạn dần, hương thơm rồi sẽ tan, nhưng sự nâng niu ta ghi lại vẫn còn ở đó. Mong Coffee Brew Journal sẽ giúp bạn giữ lại tách cà phê mình yêu—và dịu dàng dẫn lối bạn đến với một tách tiếp theo còn trọn vẹn hơn thế."</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/vi.html">Trang web</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">Trợ năng</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">Đóng góp</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Thảo luận</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">Giấy phép MIT</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

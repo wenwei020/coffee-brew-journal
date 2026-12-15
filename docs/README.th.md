@@ -71,7 +71,7 @@
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">เว็บไซต์</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/th.html">เว็บไซต์</a> ·
   <a href="../ACCESSIBILITY.md">การเข้าถึง</a> ·
   <a href="../CONTRIBUTING.md">ร่วมพัฒนา</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">กระดานสนทนา</a> ·

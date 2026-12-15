@@ -69,7 +69,7 @@
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">官网</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/zh.html">官网</a> ·
   <a href="../ACCESSIBILITY.md">无障碍声明</a> ·
   <a href="../CONTRIBUTING.md">参与共建</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">讨论区</a> ·

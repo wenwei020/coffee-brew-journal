@@ -71,7 +71,7 @@ Sou **V60&845**, um médico massoterapeuta cego da China cuja vida fora do jalec
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">Site</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/pt.html">Site</a> ·
   <a href="../ACCESSIBILITY.md">Acessibilidade</a> ·
   <a href="../CONTRIBUTING.md">Contribuir</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Discussões</a> ·

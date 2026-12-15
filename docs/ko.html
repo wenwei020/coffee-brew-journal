@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커피 브루 저널 · Coffee Brew Journal — 이번 한 잔을 기록해 다음 한 잔에 향기를 남기다</title>
+  <meta name="description" content="커피 브루 저널(Coffee Brew Journal)은 원두 정보, 추출 방식, 점수, 테이스팅 노트를 차분한 데스크톱 기록장에 담아, 이번 한 잔을 또렷이 남기고 다음 한 잔을 위한 믿음직한 단서를 이어줍니다.">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="커피 브루 저널 · Coffee Brew Journal — 이번 한 잔을 기록해 다음 한 잔에 향기를 남기다">
+  <meta property="og:description" content="커피 브루 저널(Coffee Brew Journal)은 원두 정보, 추출 방식, 점수, 테이스팅 노트를 차분한 데스크톱 기록장에 담아, 이번 한 잔을 또렷이 남기고 다음 한 잔을 위한 믿음직한 단서를 이어줍니다.">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "커피 브루 저널 · Coffee Brew Journal",
+  "description": "커피 브루 저널(Coffee Brew Journal)은 원두 정보, 추출 방식, 점수, 테이스팅 노트를 차분한 데스크톱 기록장에 담아, 이번 한 잔을 또렷이 남기고 다음 한 잔을 위한 믿음직한 단서를 이어줍니다.",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/ko.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "ko",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="커피 브루 저널 — 이번 한 잔을 기록해 다음 한 잔에 향기를 남기다" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>커피 브루 저널 · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>이번 한 잔을 기록해 다음 한 잔에 향기를 남기다</strong><br>
+        Windows 10 / 11 (64비트) · 16개 언어 지원 · 무료 오프라인
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">v1.2.0 다운로드 (설치용 EXE &amp; 포터블 ZIP)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><strong>한국어</strong></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">소프트웨어 소개 — 이번 한 잔에서 남기는 다음 한 잔의 단서</h2>
+      <p><strong>커피 브루 저널(Coffee Brew Journal)</strong>은 원두 정보, 추출 방식, 점수, 테이스팅 노트를 차분한 데스크톱 기록장에 담아, <em>이번</em> 한 잔을 또렷이 남기고 <em>다음</em> 한 잔을 위한 믿음직한 단서를 이어줍니다.</p>
+
+      <article class="card">
+        <h3>1. 모든 원두의 산지와 이력을 기록하세요</h3>
+        <p>매 추출마다 산지, 품종, 가공 방식, 배전도를 함께 저장해 두면 언제든 다시 펼쳐 어떤 원두에서 무엇이 잘 맞았는지 한눈에 되짚어볼 수 있습니다.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="커피 브루 저널 원두 등록 화면" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. 기구마다 맞춤 기록, 입문자도 막막하지 않게</h3>
+        <p>추출 기구를 고르면 그에 맞는 추출 변수, 점수, 테이스팅 노트, 다음 조정 메모를 바로 기록할 수 있습니다. 이제 막 시작하셨나요? 내장된 원두 카탈로그와 기본 추출 레시피가 빈 화면의 부담을 덜어주어, 비교하고 실험하며 나만의 취향을 차근차근 찾아갈 수 있습니다.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="추출 기구별 변수 및 클래식 레시피 화면" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. 물줄기의 리듬을 따라가는 추출</h3>
+        <p>원두와 기구를 고른 뒤 <strong>브루 가이드(Brew Guide)</strong>를 열어보세요. 추출 시작과 함께 스톱워치가 작동하며 뜸 들이기(블루밍)와 분할 푸어, 마무리까지 단계별로 안내해 줍니다. 시계에 덜 신경 쓰고 물줄기와 향기, 풍미의 변화에 온전히 집중해 보세요.</p>
+        <blockquote><em>음성 가이드 언어 안내:</em> 푸어링 음성 안내 멘트는 현재 <strong>중국어 전용</strong>으로만 녹음되어 있으며, 단계별 타이밍과 시계 효과음 안내는 16개 언어 모두에서 동일하게 작동합니다.</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="브루 가이드 크로노미터 및 단계별 타임라인" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. 검색, 비교, 공유, 그리고 안전한 백업까지</h3>
+        <p>키워드 검색과 다중 조건 필터로 지난 추출 기록을 언제든 찾아보세요. 여러 기록을 선택해 추출법과 풍미를 나란히 비교하고, 마음에 쏙 든 레시피는 자연스러운 문장으로 복사해 친구에게 공유할 수 있으며, 자동 중복 방지 기능으로 다른 PC에서도 손쉽게 백업하고 불러올 수 있습니다.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="추출 기록 비교 및 백업 화면" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. 내장된 커피 아카데미</h3>
+        <p>수년간 직접 내리며 쌓아온 추출 노하우를 내장 <strong>커피 아카데미</strong>에서 만나보세요. 원두, 드리퍼와 필터, 물 온도, 분쇄도, 푸어링 리듬부터 프렌치프레스, 침출식 스위치, 에어로프레스, 모카포트, 콜드 드립까지 일러스트 에세이, 입문용 레시피, 그리고 16개 언어로 번역된 스크린리더용 이미지 설명과 함께 차근차근 들려드립니다.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="내장 커피 아카데미 화면" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>지원 플랫폼 및 16개 언어</h3>
+        <ul>
+          <li><strong>Windows:</strong> <strong>Windows 10 / Windows 11 (64비트)</strong> 환경에 맞춰 제작되었으며, 완전한 로컬 오프라인으로 동작하고 키보드 및 스크린리더 접근성을 지원합니다.</li>
+          <li><strong>16개 언어:</strong> 시스템 언어를 자동 감지해 <strong>16개 언어</strong>(<code>English</code>, <code>简体中文</code>, <code>Русский</code>, <code>Deutsch</code>, <code>Français</code>, <code>Português</code>, <code>Español</code>, <code>日本語</code>, <code>한국어</code>, <code>Ελληνικά</code>, <code>हिन्दी</code>, <code>Tiếng Việt</code>, <code>ไทย</code>, <code>العربية (RTL)</code>, <code>Türkçe</code>, <code>Nederlands</code>)를 지원하며, 미지원 환경에서는 영어로 깔끔하게 표시됩니다.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">제작자 소개</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="흰 가운과 검은 선글라스를 착용한 중국인 시각장애인 안마 의사가 구스넥 케틀로 V60 드리퍼에 물을 붓고 있으며, 뒤편에는 진공관 Hi-Fi 오디오 시스템이 놓인 따뜻한 수채화 일러스트." width="240" height="360">
+        </figure>
+        <p>저는 중국의 시각장애인 안마 의사 <strong>V60&amp;845</strong>입니다. 흰 가운을 벗고 나면 제 일상의 즐거움은 두 가지로 남습니다. 커피를 내리는 일, 그리고 Hi-Fi 오디오를 듣는 일입니다. 몇 해 전 친구가 건넨 원두 한 봉지로 커피의 세계에 발을 들인 뒤, 오래 기억하고 싶은 풍미는 기억력에만 맡길 수 없다는 걸 깨달았습니다. 하지만 세밀한 변수 기록과 스크린리더 접근성을 모두 갖춘 커피 기록 도구를 찾기 어려웠기에, AI의 도움을 받아 직접 코딩에 나서 저 자신의 추출과 커피를 사랑하는 동료 애호가들을 위한 <strong>커피 브루 저널</strong>을 만들었습니다.</p>
+        <blockquote><em>"한 잔을 비우고 나면 향기는 흩어지지만, 정성스레 남긴 기록은 그대로 머뭅니다. 커피 브루 저널이 사랑하는 지금의 한 잔을 지켜주고, 더 좋은 다음 한 잔으로 부드럽게 이끌어 주기를 바랍니다."</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/ko.html">웹사이트</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">접근성 안내</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">기여하기</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">토론방</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">MIT 라이선스</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -71,7 +71,7 @@ Tôi là **V60&845**, một bác sĩ bấm huyệt khiếm thị đến từ Tru
 
 <p align="center">
   <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
-  <a href="https://wenwei020.github.io/coffee-brew-journal/">Trang web</a> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/vi.html">Trang web</a> ·
   <a href="../ACCESSIBILITY.md">Trợ năng</a> ·
   <a href="../CONTRIBUTING.md">Đóng góp</a> ·
   <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Thảo luận</a> ·

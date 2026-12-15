@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koffiezetdagboek · Coffee Brew Journal — Leg deze kop vast, bewaar het aroma voor de volgende</title>
+  <meta name="description" content="Coffee Brew Journal legt gegevens van koffiebonen, zetmethoden, scores en proefindrukken vast in één rustig desktopdagboek — zo vang je deze kop helder en laat je betrouwbare aanwijzingen achter voor de volgende.">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Koffiezetdagboek · Coffee Brew Journal — Leg deze kop vast, bewaar het aroma voor de volgende">
+  <meta property="og:description" content="Coffee Brew Journal legt gegevens van koffiebonen, zetmethoden, scores en proefindrukken vast in één rustig desktopdagboek — zo vang je deze kop helder en laat je betrouwbare aanwijzingen achter voor de volgende.">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Koffiezetdagboek · Coffee Brew Journal",
+  "description": "Coffee Brew Journal legt gegevens van koffiebonen, zetmethoden, scores en proefindrukken vast in één rustig desktopdagboek — zo vang je deze kop helder en laat je betrouwbare aanwijzingen achter voor de volgende.",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/nl.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "nl",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="Coffee Brew Journal — Leg deze kop vast, bewaar het aroma voor de volgende" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>Koffiezetdagboek · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>Leg deze kop vast, bewaar het aroma voor de volgende</strong><br>
+        Windows 10 / 11 (64-bit) · 16 talen · Gratis &amp; offline
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">Download v1.2.0 (Setup EXE &amp; Portable ZIP)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><strong>Nederlands</strong></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">Overzicht — Aanwijzingen uit deze kop, voor de volgende</h2>
+      <p><strong>Coffee Brew Journal</strong> legt gegevens van koffiebonen, zetmethoden, scores en proefindrukken vast in één rustig desktopdagboek — zo vang je <em>deze</em> kop helder en laat je betrouwbare aanwijzingen achter voor de <em>volgende</em>.</p>
+
+      <article class="card">
+        <h3>1. Leg de herkomst van elke boon vast</h3>
+        <p>Sla herkomst, categorie, verwerkingsmethode en brandingsgraad op bij elke bereiding, zodat je later altijd kunt terugkijken en herkennen wat werkt in elke zak bonen.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Scherm voor het invoeren van koffiebonen in Coffee Brew Journal" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. Afgestemd op elke zetmethode, toegankelijk voor beginners</h3>
+        <p>Kies je zetapparaat en Coffee Brew Journal biedt bijpassende extractieparameters, beoordelingen, smaaknotities en herinneringen voor je volgende aanpassing. Net begonnen? Ingebouwde koffiebonencatalogi en vooraf ingestelde zetrecepten zorgen ervoor dat je niet met een leeg blad hoeft te beginnen — vergelijk, experimenteer en ontdek stap voor stap jouw smaak.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="Zetparameters en klassieke receptsjablonen" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. Volg elke opschenking in het juiste ritme</h3>
+        <p>Kies je bonen en zetapparaat en open de <strong>Zetgids</strong>. Een stopwatch telt van begin tot eind mee en begeleidt je fase voor fase — van de bloom en opeenvolgende opschenkingen tot aan de afwerking — zodat je minder op de klok hoeft te letten en meer aandacht kunt schenken aan de waterstraal, het aroma en de smaak.</p>
+        <blockquote><em>Opmerking over spraakbegeleiding:</em> Gesproken opschenkinstructies zijn momenteel <strong>alleen in het Chinees</strong> opgenomen; fasetiming en akoestische kloksignalen werken in alle 16 talen.</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="Zetgids-chronometer en fasen-tijdlijn" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. Zoeken, vergelijken, delen &amp; back-uppen</h3>
+        <p>Vind eerdere bereidingen altijd terug via zoekwoorden en filters op meerdere criteria, selecteer meerdere records om methoden en smaken naast elkaar te vergelijken, kopieer elk geslaagd recept als natuurlijke tekst om met vrienden te delen en maak back-ups of importeer op andere computers met automatische bescherming tegen duplicaten.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="Vergelijking van zetgeschiedenis en back-up" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. Ingebouwde Koffieacademie</h3>
+        <p>Ontdek jarenlange praktijkervaring in de ingebouwde <strong>Koffieacademie</strong> — over koffiebonen, drippers en filters, watertemperatuur, maalgraad, opschenkritme, French Press, Immersion Switch, AeroPress, mokkapot en cold drip, compleet met geïllustreerde artikelen, basisrecepten en vertaalde beeldbeschrijvingen voor schermlezers in alle 16 talen.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="Ingebouwde Koffieacademie" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>Platform &amp; 16 talen</h3>
+        <ul>
+          <li><strong>Windows:</strong> Ontwikkeld voor <strong>Windows 10 / Windows 11 (64-bit)</strong>, draait lokaal offline en werkt volledig met toetsenbord en schermlezers.</li>
+          <li><strong>16 talen:</strong> Herkent automatisch de systeemtaal uit <strong>16 talen</strong> (<code>English</code>, <code>简体中文</code>, <code>Русский</code>, <code>Deutsch</code>, <code>Français</code>, <code>Português</code>, <code>Español</code>, <code>日本語</code>, <code>한국어</code>, <code>Ελληνικά</code>, <code>हिन्दी</code>, <code>Tiếng Việt</code>, <code>ไทย</code>, <code>العربية (RTL)</code>, <code>Türkçe</code>, <code>Nederlands</code>), en valt bij een niet-ondersteunde taal netjes terug op Engels.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">Over de auteur</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="Aquarel-illustratie van de blinde Chinese massagetherapeut V60&amp;845 in een witte jas en donkere zonnebril die vanuit een zwanenhalsketel water in een V60-dripper schenkt naast een buizen-Hi-Fi-audiosysteem." width="240" height="360">
+        </figure>
+        <p>Ik ben <strong>V60&amp;845</strong>, een blinde massagetherapeut uit China wiens leven buiten de witte jas is teruggebracht tot twee geneugten: koffiezetten en genieten van Hi-Fi-audio. Jaren geleden raakte ik via één zak bonen van een vriend verknocht aan koffie en besefte ik dat onvergetelijke smaken niet op geheugen alleen kunnen vertrouwen. Omdat er maar weinig koffiedagboeken waren die zowel uitgebreid genoeg als toegankelijk voor schermlezers zijn, begon ik met AI-ondersteund programmeren en bouwde ik <strong>Coffee Brew Journal</strong> — voor mijn eigen bereidingen en voor mede-koffieliefhebbers die klaar zijn om te beginnen.</p>
+        <blockquote><em>"Zodra een kop op is, vervliegt het aroma, maar de aandacht die we vastlegden blijft. Moge Coffee Brew Journal je helpen de kop te bewaren waar je van houdt — en je zachtjes op weg helpen naar een nog betere volgende."</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/nl.html">Website</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">Toegankelijkheid</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">Bijdragen</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Discussies</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">MIT-licentie</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

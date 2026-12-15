@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>कॉफ़ी ब्रू जर्नल · Coffee Brew Journal — इस प्याली को सहेजें, अगली के लिए खुशबू संजोए रखें</title>
+  <meta name="description" content="Coffee Brew Journal आपकी कॉफ़ी बीन्स की जानकारी, ब्रूइंग के तरीके, स्कोर और स्वाद के अनुभवों को एक शांत डेस्कटॉप डायरी में सहेजता है—ताकि आप इस प्याली को साफ़-साफ़ याद रख सकें और अगली प्याली के लिए भरोसेमंद संकेत छोड़ सकें।">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="कॉफ़ी ब्रू जर्नल · Coffee Brew Journal — इस प्याली को सहेजें, अगली के लिए खुशबू संजोए रखें">
+  <meta property="og:description" content="Coffee Brew Journal आपकी कॉफ़ी बीन्स की जानकारी, ब्रूइंग के तरीके, स्कोर और स्वाद के अनुभवों को एक शांत डेस्कटॉप डायरी में सहेजता है—ताकि आप इस प्याली को साफ़-साफ़ याद रख सकें और अगली प्याली के लिए भरोसेमंद संकेत छोड़ सकें।">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "कॉफ़ी ब्रू जर्नल · Coffee Brew Journal",
+  "description": "Coffee Brew Journal आपकी कॉफ़ी बीन्स की जानकारी, ब्रूइंग के तरीके, स्कोर और स्वाद के अनुभवों को एक शांत डेस्कटॉप डायरी में सहेजता है—ताकि आप इस प्याली को साफ़-साफ़ याद रख सकें और अगली प्याली के लिए भरोसेमंद संकेत छोड़ सकें।",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/hi.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "hi",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="Coffee Brew Journal — इस प्याली को सहेजें, अगली के लिए खुशबू संजोए रखें" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>कॉफ़ी ब्रू जर्नल · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>इस प्याली को सहेजें, अगली के लिए खुशबू संजोए रखें</strong><br>
+        Windows 10 / 11 (64-bit) · 16 भाषाएँ · मुफ़्त और ऑफ़लाइन
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">v1.2.0 डाउनलोड करें (Setup EXE और Portable ZIP)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><strong>हिन्दी</strong></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><a href="tr.html">Türkçe</a></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">सॉफ़्टवेयर परिचय — इस प्याली के सूत्र, अगली प्याली के लिए</h2>
+      <p><strong>Coffee Brew Journal</strong> आपकी कॉफ़ी बीन्स की जानकारी, ब्रूइंग के तरीके, स्कोर और स्वाद के अनुभवों को एक शांत डेस्कटॉप डायरी में सहेजता है—ताकि आप <em>इस</em> प्याली को साफ़-साफ़ याद रख सकें और <em>अगली</em> प्याली के लिए भरोसेमंद संकेत छोड़ सकें।</p>
+
+      <article class="card">
+        <h3>1. हर बीन की कहानी सहेजें</h3>
+        <p>हर ब्रू के साथ बीन्स की उत्पत्ति, श्रेणी, प्रोसेसिंग विधि और रोस्ट स्तर सहेजें, ताकि बाद में आप आसानी से देख और पहचान सकें कि किस पैकेट में कौन-सा तरीका सबसे बेहतर काम करता है।</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Coffee Brew Journal बीन प्रविष्टि स्क्रीन" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. हर ब्रूअर के अनुरूप, शुरुआती लोगों के लिए भी सहज</h3>
+        <p>अपना ब्रूअर चुनें और Coffee Brew Journal आपको उसके अनुरूप एक्सट्रैक्शन पैरामीटर, रेटिंग, टेस्टिंग नोट्स और अगले सुधार के लिए रिमाइंडर देता है। अभी शुरुआत कर रहे हैं? बिल्ट-इन कॉफ़ी बीन कैटलॉग और प्रीसेट ब्रूइंग रेसिपीज़ आपको बिल्कुल शून्य से शुरू नहीं होने देतीं—तुलना करें, प्रयोग करें और धीरे-धीरे अपना पसंदीदा स्वाद खोजें।</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="ब्रूअर पैरामीटर और क्लासिक रेसिपी टेम्प्लेट" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. हर पोर की लय के साथ चलें</h3>
+        <p>अपनी बीन्स और ब्रूअर चुनें, फिर <strong>ब्रू गाइड (Brew Guide)</strong> खोलें। एक स्टॉपवॉच शुरुआत से अंत तक समय गिनती है और ब्लूम से लेकर चरणबद्ध पोरिंग और अंतिम फ़िनिश तक हर पड़ाव पर आपका मार्गदर्शन करती है—ताकि घड़ी देखने में कम ध्यान जाए और आप पानी की धार, खुशबू और स्वाद का पूरा आनंद ले सकें।</p>
+        <blockquote><em>वॉइस गाइडेंस भाषा नोट:</em> पोरिंग के लिए बोले जाने वाले वॉइस निर्देश फ़िलहाल केवल <strong>चीनी (Chinese)</strong> भाषा में रिकॉर्ड किए गए हैं; चरणों की टाइमिंग और ध्वनि घड़ी संकेत सभी 16 भाषाओं में काम करते हैं।</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="ब्रू गाइड टाइमर और चरणबद्ध टाइमलाइन" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. खोजें, तुलना करें, साझा करें और बैकअप लें</h3>
+        <p>कीवर्ड खोज और बहु-मानदंड फ़िल्टर की मदद से पुराने ब्रू कभी भी ढूँढें, तरीकों और स्वादों की आमने-सामने तुलना करने के लिए कई रिकॉर्ड एक साथ चुनें, किसी भी संतोषजनक रेसिपी को दोस्तों के साथ साझा करने के लिए स्वाभाविक टेक्स्ट के रूप में कॉपी करें, और स्वचालित डुप्लिकेट सुरक्षा के साथ अलग-अलग कंप्यूटरों के बीच बैकअप या इम्पोर्ट करें।</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="ब्रू इतिहास की तुलना और बैकअप प्रबंधन" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. बिल्ट-इन कॉफ़ी अकादमी</h3>
+        <p>बिल्ट-इन <strong>कॉफ़ी अकादमी (Coffee Academy)</strong> में वर्षों के व्यावहारिक ब्रूइंग अनुभव पढ़ें—जिसमें कॉफ़ी बीन्स, ड्रिपर और फ़िल्टर, पानी का तापमान, ग्राइंड साइज़, पोरिंग की लय, फ़्रेंच प्रेस, इमर्शन स्विच, एयरोप्रेस, मोका पॉट और कोल्ड ड्रिप शामिल हैं; साथ ही सचित्र लेख, शुरुआती रेसिपीज़ और सभी 16 भाषाओं में अनुवादित स्क्रीन-रीडर छवि विवरण भी मिलते हैं।</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="बिल्ट-इन कॉफ़ी अकादमी" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>प्लेटफ़ॉर्म और 16 भाषाएँ</h3>
+        <ul>
+          <li><strong>Windows के लिए:</strong> <strong>Windows 10 / Windows 11 (64-bit)</strong> के लिए निर्मित, पूरी तरह स्थानीय रूप से ऑफ़लाइन चलता है, और कीबोर्ड व स्क्रीन रीडर के साथ सुगमता से काम करता है।</li>
+          <li><strong>16 भाषाएँ:</strong> यह <strong>16 भाषाओं</strong> (<code>English</code>, <code>简体中文</code>, <code>Русский</code>, <code>Deutsch</code>, <code>Français</code>, <code>Português</code>, <code>Español</code>, <code>日本語</code>, <code>한국어</code>, <code>Ελληνικά</code>, <code>हिन्दी</code>, <code>Tiếng Việt</code>, <code>ไทย</code>, <code>العربية (RTL)</code>, <code>Türkçe</code>, <code>Nederlands</code>) में सिस्टम की भाषा अपने आप पहचानता है, और असमर्थित वातावरण में साफ़ तौर पर अंग्रेज़ी पर डिफ़ॉल्ट होता है।</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">लेखक के बारे में</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="गर्म रंगों का वॉटरकलर चित्रण: सफ़ेद कोट और काले धूप के चश्मे में चीन के दृष्टिहीन मसाज चिकित्सक V60&amp;845 वैक्यूम-ट्यूब Hi-Fi ऑडियो सिस्टम के पास गूज़नेक केतली से V60 ड्रिपर में पानी डालते हुए।" width="240" height="360">
+        </figure>
+        <p>मैं <strong>V60&amp;845</strong> हूँ—चीन से एक दृष्टिहीन मसाज चिकित्सक, जिनका सफ़ेद कोट के बाहर का जीवन दो खुशियाँ समेटे हुए है: कॉफ़ी बनाना और Hi-Fi ऑडियो का आनंद लेना। वर्षों पहले एक दोस्त से मिली कॉफ़ी बीन्स की एक थैली ने मुझे इस दुनिया में खींच लिया; मुझे एहसास हुआ कि यादगार स्वादों को सिर्फ़ याददाश्त के भरोसे नहीं छोड़ा जा सकता—और जब मुझे ऐसा कोई कॉफ़ी लॉग नहीं मिला जो पर्याप्त विस्तृत भी हो और स्क्रीन रीडर के लिए सुलभ भी, तो मैंने AI-सहायता प्राप्त कोडिंग का सहारा लिया और अपने ब्रूज़ तथा अन्य कॉफ़ी प्रेमियों के लिए <strong>Coffee Brew Journal</strong> बनाया।</p>
+        <blockquote><em>"प्याली ख़त्म होते ही उसकी खुशबू धीरे-धीरे उड़ जाती है, लेकिन जो लगन हमने दर्ज की, वह बनी रहती है। आशा है Coffee Brew Journal आपको आपकी पसंदीदा प्याली सहेजने में मदद करेगा—और आहिस्ता से आपको उससे भी बेहतर अगली प्याली की ओर ले जाएगा।"</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/hi.html">वेबसाइट</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">सुगम्यता</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">योगदान करें</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">चर्चा मंच</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">MIT लाइसेंस</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

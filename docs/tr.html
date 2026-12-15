@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kahve Demleme Günlüğü · Coffee Brew Journal — Bu Fincanı Kaydet, Aromasını Bir Sonrakine Sakla</title>
+  <meta name="description" content="Kahve Demleme Günlüğü (Coffee Brew Journal); kahve çekirdeği bilgilerini, demleme yöntemlerini, puanları ve tadım izlenimlerini dingin bir masaüstü günlüğünde toplar—bu fincanı net bir şekilde kayda almanıza ve bir sonraki fincan için güvenilir ipuçları bırakmanıza yardımcı olur.">
+  <link rel="canonical" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="x-default" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="en" href="https://wenwei020.github.io/coffee-brew-journal/">
+  <link rel="alternate" hreflang="zh" href="https://wenwei020.github.io/coffee-brew-journal/zh.html">
+  <link rel="alternate" hreflang="ru" href="https://wenwei020.github.io/coffee-brew-journal/ru.html">
+  <link rel="alternate" hreflang="de" href="https://wenwei020.github.io/coffee-brew-journal/de.html">
+  <link rel="alternate" hreflang="fr" href="https://wenwei020.github.io/coffee-brew-journal/fr.html">
+  <link rel="alternate" hreflang="pt" href="https://wenwei020.github.io/coffee-brew-journal/pt.html">
+  <link rel="alternate" hreflang="es" href="https://wenwei020.github.io/coffee-brew-journal/es.html">
+  <link rel="alternate" hreflang="ja" href="https://wenwei020.github.io/coffee-brew-journal/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://wenwei020.github.io/coffee-brew-journal/ko.html">
+  <link rel="alternate" hreflang="el" href="https://wenwei020.github.io/coffee-brew-journal/el.html">
+  <link rel="alternate" hreflang="hi" href="https://wenwei020.github.io/coffee-brew-journal/hi.html">
+  <link rel="alternate" hreflang="vi" href="https://wenwei020.github.io/coffee-brew-journal/vi.html">
+  <link rel="alternate" hreflang="th" href="https://wenwei020.github.io/coffee-brew-journal/th.html">
+  <link rel="alternate" hreflang="ar" href="https://wenwei020.github.io/coffee-brew-journal/ar.html">
+  <link rel="alternate" hreflang="tr" href="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <link rel="alternate" hreflang="nl" href="https://wenwei020.github.io/coffee-brew-journal/nl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kahve Demleme Günlüğü · Coffee Brew Journal — Bu Fincanı Kaydet, Aromasını Bir Sonrakine Sakla">
+  <meta property="og:description" content="Kahve Demleme Günlüğü (Coffee Brew Journal); kahve çekirdeği bilgilerini, demleme yöntemlerini, puanları ve tadım izlenimlerini dingin bir masaüstü günlüğünde toplar—bu fincanı net bir şekilde kayda almanıza ve bir sonraki fincan için güvenilir ipuçları bırakmanıza yardımcı olur.">
+  <meta property="og:url" content="https://wenwei020.github.io/coffee-brew-journal/tr.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png">
+  <link rel="alternate" type="text/plain" title="LLM Context Summary" href="https://wenwei020.github.io/coffee-brew-journal/llms.txt">
+  <style>
+    :root {
+      --canvas: #F3ECE0;
+      --surface: #FCF9F2;
+      --ink: #2B1D14;
+      --muted: #5A4537;
+      --olive: #3C4F38;
+      --copper: #B46234;
+      --brass: #C29356;
+      --rule: #DECDB7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", "Microsoft YaHei", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--olive);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      left: 16px;
+      z-index: 100;
+      outline: 3px solid var(--copper);
+    }
+    a { color: #7C3816; }
+    a:focus, button:focus {
+      outline: 3px solid var(--copper);
+      outline-offset: 2px;
+    }
+    header {
+      background: linear-gradient(180deg, #F8F1E5 0%, #F1E7D6 100%);
+      border-bottom: 2px solid var(--brass);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 3.1vw, 2.4rem); line-height: 1.25; }
+    h2 { border-bottom: 1px solid var(--brass); padding-bottom: 6px; margin-top: 2.2rem; }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--brass);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary { background: var(--olive); border-color: #283824; color: #FFFFFF; }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+    }
+    figure {
+      margin: 14px 0 4px;
+      background: #FAF5EC;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    figure img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+    blockquote {
+      margin: 12px 0;
+      padding: 10px 14px;
+      border-left: 3px solid var(--copper);
+      background: rgba(180, 98, 52, 0.06);
+      color: var(--muted);
+    }
+    [dir="rtl"] blockquote {
+      border-left: none;
+      border-right: 3px solid var(--copper);
+    }
+    footer {
+      border-top: 1px solid var(--brass);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Kahve Demleme Günlüğü · Coffee Brew Journal",
+  "description": "Kahve Demleme Günlüğü (Coffee Brew Journal); kahve çekirdeği bilgilerini, demleme yöntemlerini, puanları ve tadım izlenimlerini dingin bir masaüstü günlüğünde toplar—bu fincanı net bir şekilde kayda almanıza ve bir sonraki fincan için güvenilir ipuçları bırakmanıza yardımcı olur.",
+  "operatingSystem": "Windows 10, Windows 11 (x64)",
+  "softwareVersion": "1.2.0",
+  "url": "https://wenwei020.github.io/coffee-brew-journal/tr.html",
+  "downloadUrl": "https://github.com/wenwei020/coffee-brew-journal/releases/latest",
+  "codeRepository": "https://github.com/wenwei020/coffee-brew-journal",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "inLanguage": "tr",
+  "author": {
+    "@type": "Person",
+    "name": "V60&845",
+    "email": "mailto:896595089@qq.com"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="wrap" style="text-align:center;">
+      <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/logo.png" alt="Kahve Demleme Günlüğü — Bu Fincanı Kaydet, Aromasını Bir Sonrakine Sakla" width="380" style="max-width:100%;height:auto;margin-bottom:12px;">
+      <h1>Kahve Demleme Günlüğü · Coffee Brew Journal</h1>
+      <p class="lead" style="margin:0 auto 10px;">
+        <strong>Bu Fincanı Kaydet, Aromasını Bir Sonrakine Sakla</strong><br>
+        Windows 10 / 11 (64-bit) · 16 Dil · Ücretsiz &amp; Çevrimdışı
+      </p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://github.com/wenwei020/coffee-brew-journal/releases/latest">v1.2.0 İndir (Kurulum EXE &amp; Taşınabilir ZIP)</a>
+        <a class="btn" href="https://github.com/wenwei020/coffee-brew-journal">GitHub</a>
+      </div>
+      <ul class="lang-nav" style="justify-content:center;" aria-label="Language Editions">
+        <li><a href="index.html">English</a></li>
+        <li><a href="zh.html">简体中文</a></li>
+        <li><a href="ru.html">Русский</a></li>
+        <li><a href="de.html">Deutsch</a></li>
+        <li><a href="fr.html">Français</a></li>
+        <li><a href="pt.html">Português</a></li>
+        <li><a href="es.html">Español</a></li>
+        <li><a href="ja.html">日本語</a></li>
+        <li><a href="ko.html">한국어</a></li>
+        <li><a href="el.html">Ελληνικά</a></li>
+        <li><a href="hi.html">हिन्दी</a></li>
+        <li><a href="vi.html">Tiếng Việt</a></li>
+        <li><a href="th.html">ไทย</a></li>
+        <li><a href="ar.html">العربية</a></li>
+        <li><strong>Türkçe</strong></li>
+        <li><a href="nl.html">Nederlands</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section aria-labelledby="sec-overview">
+      <h2 id="sec-overview">Yazılıma Genel Bakış — Bu Fincandan Bir Sonrakine İpuçları</h2>
+      <p><strong>Kahve Demleme Günlüğü (Coffee Brew Journal)</strong>; kahve çekirdeği bilgilerini, demleme yöntemlerini, puanları ve tadım izlenimlerini dingin bir masaüstü günlüğünde toplar—<em>bu</em> fincanı net bir şekilde kayda almanıza ve <em>bir sonraki</em> fincan için güvenilir ipuçları bırakmanıza yardımcı olur.</p>
+
+      <article class="card">
+        <h3>1. Her Çekirdeğin Kökenini Kaydedin</h3>
+        <p>Menşei, türü, işleme yöntemi ve kavrum derecesini her demlemeyle birlikte kaydedin; böylece herhangi bir paket çekirdekte neyin işe yaradığını dilediğiniz zaman yeniden görüp tanıyabilirsiniz.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-01-entry.png" alt="Kahve Demleme Günlüğü Çekirdek Giriş Ekranı" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>2. Her Demleyiciye Uygun, Başlangıç İçin Dostane</h3>
+        <p>Demleyicinizi seçin; Kahve Demleme Günlüğü buna uygun ekstraksiyon parametrelerini, puanlamayı, tadım notlarını ve bir sonraki ayar için hatırlatmalarını sunsun. Yeni mi başlıyorsunuz? Yerleşik kahve çekirdeği kataloğu ve hazır demleme tarifleri sayesinde boş bir sayfayla başlamazsınız—adım adım karşılaştırın, deneyin ve kendi damak tadınızı keşfedin.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-02-detail.png" alt="Demleyici Parametreleri ve Klasik Şablonlar" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>3. Her Döküşü Ritimle Takip Edin</h3>
+        <p>Çekirdeğinizi ve demleyicinizi seçin, ardından <strong>Demleme Rehberi</strong>'ni açın. Kronometre baştan sona sayar ve ön demlemeden (bloom) aşamalı döküşlere ve son bitişe kadar size adım adım rehberlik eder; böylece saate bakmaya daha az çaba harcar, su akışının, aromanın ve lezzetin keyfini çıkarmaya daha çok odaklanırsınız.</p>
+        <blockquote><em>Sesli rehberlik dili notu:</em> Sesli döküş yönlendirmeleri şu anda yalnızca <strong>Çince</strong> olarak kaydedilmiştir; aşama zamanlaması ve akustik saat uyarıları ise 16 dilin tamamında çalışır.</blockquote>
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-03-timer.png" alt="Demleme Rehberi Kronometresi ve Aşama Zaman Çizelgesi" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>4. Arayın, Karşılaştırın, Paylaşın ve Yedekleyin</h3>
+        <p>Anahtar kelime araması ve çoklu filtreleme ile geçmiş demlemelerinize dilediğiniz an ulaşın; yöntemleri ve tatları yan yana kıyaslamak için birden fazla kaydı seçin, içinize sinen herhangi bir tarifi arkadaşlarınızla paylaşmak üzere doğal akıcı bir metin olarak kopyalayın ve otomatik yinelenen kayıt korumasıyla bilgisayarlar arasında kolayca yedekleyip içe aktarın.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-04-history.png" alt="Demleme Geçmişi Karşılaştırma ve Yedekleme" width="960" height="720">
+        </figure>
+      </article>
+      <article class="card">
+        <h3>5. Yerleşik Kahve Akademisi</h3>
+        <p>Yerleşik <strong>Kahve Akademisi</strong>'nde yılların uygulamalı demleme deneyimlerini keşfedin—kahve çekirdekleri, dripper ve filtre kâğıtları, su sıcaklığı, öğütme boyutu, döküş ritmi, French Press, Immersion Switch, AeroPress, Moka Pot ve Cold Drip konularını resimli yazılar, başlangıç tarifleri ve 16 dilin tamamına çevrilmiş ekran okuyucu görsel betimlemeleriyle inceleyin.</p>
+        
+        <figure>
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/en-05-academy.png" alt="Yerleşik Kahve Akademisi" width="960" height="720">
+        </figure>
+      </article>
+
+      <article class="card">
+        <h3>Platform ve 16 Dil</h3>
+        <ul>
+          <li><strong>Windows:</strong> <strong>Windows 10 / Windows 11 (64-bit)</strong> için geliştirilmiştir; yerel olarak çevrimdışı çalışır, tam klavye ve ekran okuyucu uyumludur.</li>
+          <li><strong>16 Dil:</strong> Sistem dilini <strong>16 dil</strong> arasında otomatik olarak algılar (<code>English</code>, <code>简体中文</code>, <code>Русский</code>, <code>Deutsch</code>, <code>Français</code>, <code>Português</code>, <code>Español</code>, <code>日本語</code>, <code>한국어</code>, <code>Ελληνικά</code>, <code>हिन्दी</code>, <code>Tiếng Việt</code>, <code>ไทย</code>, <code>العربية (RTL)</code>, <code>Türkçe</code>, <code>Nederlands</code>); desteklenmeyen ortamlarda varsayılan olarak İngilizce açılır.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-author">
+      <h2 id="sec-author">Yazar Hakkında</h2>
+      <div class="card">
+        <figure style="max-width:240px;margin:0 auto 14px;text-align:center;">
+          <img src="https://raw.githubusercontent.com/wenwei020/coffee-brew-journal/main/assets/coffee-author-v60-hifi.png" alt="Beyaz önlük ve koyu güneş gözlüğü takan görme engelli Çinli masaj hekimi V60&amp;845’in, lambalı bir Hi-Fi ses sisteminin yanında kaz boynu ibrikle V60 dripper’a su döktüğünü gösteren suluboya illüstrasyon." width="240" height="360">
+        </figure>
+        <p>Ben <strong>V60&amp;845</strong>; Çin'den görme engelli bir masaj hekimiyim. Beyaz önlüğü çıkardıktan sonra hayatımdaki uğraşlar iki keyfe sığdı: kahve demlemek ve Hi-Fi müzik dinlemek. Yıllar önce bir arkadaşımın hediye ettiği tek bir paket çekirdekle kahveye tutuldum; unutulmaz lezzetlerin yalnızca hafızaya emanet edilemeyeceğini fark edince ve hem yeterince kapsamlı hem de ekran okuyuculara tam uyumlu pek az kahve günlüğü bulabildiğim için yapay zekâ destekli kodlamaya yönelip kendi demlemelerim ve kahve yolculuğuna çıkmaya hazır dostlar için <strong>Kahve Demleme Günlüğü (Coffee Brew Journal)</strong>'nü geliştirdim.</p>
+        <blockquote><em>"Bir fincan bitince aroması dağılır, ama kaydettiğimiz özen kalır. Kahve Demleme Günlüğü'nün sevdiğiniz fincanı saklamanıza yardımcı olmasını ve daha da güzel bir sonraki fincana nazikçe yol göstermesini dilerim."</em></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap" style="text-align:center;">
+      <p>
+        <strong>V60&amp;845</strong> · <a href="mailto:896595089@qq.com">896595089@qq.com</a> ·
+        <a href="https://wenwei020.github.io/coffee-brew-journal/tr.html">Web Sitesi</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/ACCESSIBILITY.md">Erişilebilirlik</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/CONTRIBUTING.md">Katkıda Bulun</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">Tartışmalar</a> ·
+        <a href="https://github.com/wenwei020/coffee-brew-journal/blob/main/LICENSE">MIT Lisansı</a> ·
+        <a href="llms.txt"><code>llms.txt</code></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
