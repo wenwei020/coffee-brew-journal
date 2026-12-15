@@ -1,40 +1,79 @@
-# コーヒー抽出日誌（珈琲有記）v1.2.0
+# コーヒー抽出日誌 · Coffee Brew Journal
 
-**視覚障害のある方も晴眼のコーヒー好きも快適に使えるスクリーンリーダー最適化の抽出記録・タイマー・15章図解コーヒー学院（Windows向け・全16言語対応）。**
+<p align="center">
+  <img src="../assets/logo.png" alt="Coffee Brew Journal（コーヒー抽出日誌）— この一杯を記し、次の一杯に香りを残す" width="440">
+</p>
 
-[English](../README.md) | [简体中文](README.zh.md) | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Português](README.pt.md) | [Español](README.es.md) | **日本語** | [한국어](README.ko.md) | [Ελληνικά](README.el.md) | [हिन्दी](README.hi.md) | [Tiếng Việt](README.vi.md) | [ไทย](README.th.md) | [العربية](README.ar.md) | [Türkçe](README.tr.md) | [Nederlands](README.nl.md)
+<h3 align="center">この一杯を記し、次の一杯に香りを残す</h3>
 
----
+<p align="center">
+  <strong>Windows 10 / 11（64ビット）対応 · 全16言語収録 · 無料・完全オフライン</strong>
+</p>
 
-## v1.2.0
+<p align="center">
+  <a href="../README.md">English</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ru.md">Русский</a> | <a href="README.de.md">Deutsch</a> | <a href="README.fr.md">Français</a> | <a href="README.pt.md">Português</a> | <a href="README.es.md">Español</a> | <strong>日本語</strong> | <a href="README.ko.md">한국어</a> | <a href="README.el.md">Ελληνικά</a> | <a href="README.hi.md">हिन्दी</a> | <a href="README.vi.md">Tiếng Việt</a> | <a href="README.th.md">ไทย</a> | <a href="README.ar.md">العربية</a> | <a href="README.tr.md">Türkçe</a> | <a href="README.nl.md">Nederlands</a>
+</p>
 
-- **全16言語対応（UI ＋ コーヒー学院全23記事）：** Windows の表示言語を自動検出し、未対応環境では英語にフォールバックします（`COFFEE_LANG=ja` も利用可能）。
-- **喫茶店風デザイン刷新＆控えめなアニメーション：** リネン紙の質感、湯気がゆらぐ真鍮ヘッダー、真鍮ベゼルの抽出クロノメーターを実装しつつ、NVDA/JAWS の操作性・ハイコントラスト配慮を完全に維持。
-- **音声抽出ガイドに関するご案内：** 抽出中の音声ガイダンスは現在 **中国語版のみ** 対応しており、日本語版では「抽出ガイド」ボタンのフォーカス時やツールチップにその旨を明記しています。
-
-> ※ 音声による抽出手法ガイドは現在**中国語版のみ**のご提供となります。
-
----
-
-## Download (v1.2.0)
-
-[**GitHub Releases 最新版 (v1.2.0)**](https://github.com/wenwei020/coffee-brew-journal/releases/latest) より `CoffeeBrewJournal-Setup-1.2.0-x64.exe` または `CoffeeBrewJournal-Portable-1.2.0-win-x64.zip` をダウンロードできます。
+<p align="center">
+  <a href="https://github.com/wenwei020/coffee-brew-journal/releases/latest"><strong>v1.2.0 をダウンロード（インストーラー EXE &amp; ポータブル ZIP）</strong></a>
+</p>
 
 ---
 
-## Author · V60&845
+## ソフトウェア概要 — この一杯から、次の一杯への手がかりを
 
-> 作者は中国の全盲マッサージ師 **V60&845**。ハンドドリップと真空管 Hi-Fi オーディオを愛する作者が、視覚障害者でも細かなレシピを比較できるようにと開発しました。
+**Coffee Brew Journal（コーヒー抽出日誌）** は、コーヒー豆の情報、抽出レシピ、評価、テイスティングノートを静かなデスクトップ日誌にすっきり記録するアプリです。「この一杯」の味わいを確かな言葉で残し、理想の「次の一杯」へとつなぐ手がかりを届けます。
+
+### 1. すべての豆の来歴を丁寧に記録
+![Coffee Brew Journal コーヒー豆登録画面](../assets/en-01-entry.png)
+
+生産地や品種、精製方法、焙煎度を抽出記録と一緒に保存できます。同じ豆をもう一度手に取ったときも、どんな条件が心地よい一杯を生んだのかをすぐに振り返れます。
+
+### 2. 器具ごとに寄り添い、初心者にもやさしい設計
+![抽出器具パラメーターと定番レシピテンプレート画面](../assets/en-02-detail.png)
+
+使用する抽出器具を選ぶと、それに合わせた抽出パラメーターや評価項目、テイスティングメモ、次回の調整メモまで記録できます。これから始める方も、内蔵されたコーヒー豆カタログと定番レシピから気軽にスタート可能。白紙の前で迷うことなく、飲み比べや試行錯誤を重ねながら自分だけの好みを見つけられます。
+
+### 3. リズムに合わせて、ひと注ぎごとに寄り添う
+![抽出ガイドのクロノメーターとステージタイムライン画面](../assets/en-03-timer.png)
+
+豆と器具を選んだら**抽出ガイド**を開きましょう。ストップウォッチが抽出の始まりから終わりまでを計測し、蒸らしから分割注水、仕上げの落とし切りまでステップごとに案内します。時計ばかりを追う手間を減らし、お湯の落ちる様子や立ちのぼる香り、味わいの変化にじっくり向き合えます。
+
+> *音声ガイダンスの言語について：* 音声による注水ガイドは現在**中国語のみ**の収録となっておりますが、各工程のタイマー計測と音響クロック合図は全16言語でご利用いただけます。
+
+### 4. 検索・比較・共有・バックアップ
+![抽出履歴の比較とバックアップ管理画面](../assets/en-04-history.png)
+
+過去の抽出記録はキーワード検索や複数条件の絞り込みでいつでも呼び出せます。気になる記録を複数選んで淹れ方や風味を並べて比較したり、お気に入りのレシピを自然な文章としてコピーして友人に共有したり、自動重複保護付きで別のPCへバックアップ・インポートしたりできます。
+
+### 5. 内蔵「コーヒー学院」
+![内蔵のコーヒー学院画面](../assets/en-05-academy.png)
+
+長年の抽出実践から生まれた知見をまとめた**コーヒー学院**をアプリ内に収録。コーヒー豆の基礎からドリッパーとペーパーフィルターの選び方、湯温・挽き目・注湯のリズム、さらにフレンチプレス、浸漬式スイッチ、エアロプレス、マキネッタ（モカポット）、水出し（コールドドリップ）まで、図解入りのエッセイや初心者向けレシピとともに、全16言語に翻訳されたスクリーンリーダー向け画像解説も備えています。
+
+### 対応環境と16言語サポート
+- **Windows：** **Windows 10 / Windows 11（64ビット）** 向けに開発され、ローカルで完全オフライン動作します。キーボード操作およびスクリーンリーダーに対応しています。
+- **16言語対応：** **全16言語**（`English`、`简体中文`、`Русский`、`Deutsch`、`Français`、`Português`、`Español`、`日本語`、`한국어`、`Ελληνικά`、`हिन्दी`、`Tiếng Việt`、`ไทย`、`العربية (RTL)`、`Türkçe`、`Nederlands`）のシステム言語を自動検出し、未対応の環境では英語にフォールバックします。
 
 ---
 
-## Highlights
+## 作者について
 
-- **世界72産地データベース＆焙煎国フィールド**
-- **12種類の抽出器具＆39種類の定番レシピテンプレート**（V60、Switch、Timemore Delta、エアロプレス、フレンチプレス、マキネッタ、水出し）
-- **アナログ抽出時計・時計音・ジャズBGM付きタイマー**
-- **履歴検索・横並びレシピ比較・完全ローカル SQLite 保存**
-- **全23記事の図解「コーヒー学院」を日本語化（`alt` 代替テキストも翻訳済み）**
+<p align="center">
+  <img src="../assets/coffee-author-v60-hifi.png" alt="白い診察着と濃いサングラスを身につけた中国人の視覚障害マッサージ医師 V60&amp;845 が、真空管 Hi-Fi オーディオの傍らで細口ケトルから V60 ドリッパーへお湯を注ぐ姿を描いた水彩イラスト。" width="200">
+</p>
 
-- **GitHub Repository:** [https://github.com/wenwei020/coffee-brew-journal](https://github.com/wenwei020/coffee-brew-journal)
-- **Contact:** **V60&845** · `896595089@qq.com`
+私は中国でマッサージ医師として働く全盲の **V60&845** です。白衣を脱いだあとの日々の楽しみは、いつしか「コーヒーを淹れること」と「Hi-Fiオーディオを聴くこと」のふたつだけになりました。数年前に友人から贈られたひと袋の豆をきっかけにコーヒーの世界へ魅了されましたが、忘れがたい一杯の味わいは記憶だけに頼りきれないと気づきました。ところが、記録項目が充実していてなおかつスクリーンリーダーでも快適に使えるコーヒー日誌はほとんど見つからず、AI支援コーディングの力を借りて **Coffee Brew Journal** を自ら開発しました。まずは自分の日々の抽出のために、そしてこれからコーヒーの世界へ飛び込もうとする仲間たちのために。
+
+> *「一杯を飲み終えれば香りは薄れてゆきますが、記した思いと手間は残ります。Coffee Brew Journal が、あなたの愛する一杯をそっと留め、さらに心地よい次の一杯へと優しく導いてくれますように。」*
+
+---
+
+<p align="center">
+  <strong>V60&amp;845</strong> · <code>896595089@qq.com</code> ·
+  <a href="https://wenwei020.github.io/coffee-brew-journal/">公式サイト</a> ·
+  <a href="../ACCESSIBILITY.md">アクセシビリティ</a> ·
+  <a href="../CONTRIBUTING.md">コントリビュート</a> ·
+  <a href="https://github.com/wenwei020/coffee-brew-journal/discussions">ディスカッション</a> ·
+  <a href="../LICENSE">MIT ライセンス</a>
+</p>
